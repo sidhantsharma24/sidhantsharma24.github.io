@@ -6,7 +6,7 @@ function Navbar() {
             <nav className="nav-container">
 
                 <a href="#home" className="nav-brand">
-                    SS.
+                    SS
                 </a>
 
                 <ul className="nav-links">
