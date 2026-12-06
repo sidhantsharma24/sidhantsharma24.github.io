@@ -1,9 +1,9 @@
 :root {
-    --bg-primary: #0f1117;
+    --bg-primary: #161616;
     --bg-secondary: #181b23;
-    --text-primary: #e6e6e6;
-    --text-secondary: #9ca3af;
-    --accent: #a78bfa;
+    --text-primary: #f2f2f2;
+    --text-secondary: #bcbcbc;
+    --accent: #da3e3e;
     --border: #2a2d37;
 
     font-family: Arial, Helvetica, sans-serif;

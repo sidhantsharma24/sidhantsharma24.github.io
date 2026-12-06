@@ -1,5 +1,6 @@
 import './App.css'
 import Navbar from './components/Navbar.jsx'
+import Hero from './components/Hero.jsx'
 
 function App() {
     return (
@@ -7,8 +8,7 @@ function App() {
             <Navbar />
 
             <main id="home">
-                <h1>Sidhant Sharma</h1>
-                <p>Cybersecurity & IT Infrastructure</p>
+                <Hero />
             </main>
         </>
     )
