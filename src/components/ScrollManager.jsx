@@ -14,7 +14,7 @@ function ScrollManager() {
 
             if (element) {
                 element.scrollIntoView({
-                    behavior: 'smooth'
+                    behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
                 })
             }
         } else {

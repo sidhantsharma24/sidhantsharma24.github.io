@@ -46,6 +46,7 @@ i18n
 
 function updateDocumentLanguage(language) {
     document.documentElement.lang = language
+
 }
 
 i18n.on('languageChanged', updateDocumentLanguage)

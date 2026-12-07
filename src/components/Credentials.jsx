@@ -46,7 +46,7 @@ function Credentials() {
 
                                     {item.logo && (
                                         <img
-                                            className="university-logo"
+                                            className={`university-logo university-logo--${item.id}`}
                                             src={item.logo}
                                             alt={t('credentials.logo', {
                                                 institution: item.institution

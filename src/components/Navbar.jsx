@@ -68,13 +68,13 @@ function Navbar() {
 
                 <ul id="primary-navigation" className={`nav-links${open ? ' is-open' : ''}`}>
                     <li>
-                        <NavLink to="/" end onClick={() => setOpen(false)}>
+                        <Link to="/" className={location.pathname === "/" && !location.hash ? "active" : undefined} aria-current={location.pathname === "/" && !location.hash ? "page" : undefined} onClick={() => setOpen(false)}>
                             {t('nav.home')}
-                        </NavLink>
+                        </Link>
                     </li>
 
                     <li>
-                        <Link to="/#about" onClick={() => setOpen(false)}>
+                        <Link to="/#about" className={location.pathname === "/" && location.hash === "#about" ? "active" : undefined} aria-current={location.pathname === "/" && location.hash === "#about" ? "location" : undefined} onClick={() => setOpen(false)}>
                             {t('nav.about')}
                         </Link>
                     </li>
@@ -92,7 +92,7 @@ function Navbar() {
                     </li>
 
                     <li>
-                        <Link to="/#contact" onClick={() => setOpen(false)}>
+                        <Link to="/#contact" className={location.pathname === "/" && location.hash === "#contact" ? "active" : undefined} aria-current={location.pathname === "/" && location.hash === "#contact" ? "location" : undefined} onClick={() => setOpen(false)}>
                             {t('nav.contact')}
                         </Link>
                     </li>

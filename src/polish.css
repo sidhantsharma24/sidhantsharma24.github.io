@@ -1,0 +1,38 @@
+/* Final visual refinements, shared across themes. */
+:root[data-theme="light"] {
+    --glass-bg: rgba(245, 245, 247, 0.78);
+}
+
+/* Preserve the original white lettering and red university mark. */
+:root[data-theme="light"] .university-logo--chitkara {
+    background: #161616;
+    padding: 8px;
+    border-radius: 6px;
+    width: 166px;
+    height: 61px;
+}
+
+:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+}
+
+section[id] { scroll-margin-top: 112px; }
+
+.carousel-category { color: #ff9292; }
+:root[data-theme="light"] .carousel-category { color: #a9d4ff; }
+.carousel-slide:hover .carousel-link { color: #fff; text-decoration: underline; }
+
+@media (max-width: 1024px) {
+    section[id] { scroll-margin-top: 84px; }
+}
+@media (max-width: 768px) {
+    .carousel-overlay { background: rgba(0, 0, 0, 0.79); }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}

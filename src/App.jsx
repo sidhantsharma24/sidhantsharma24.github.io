@@ -8,12 +8,14 @@ import ProjectsPage from './pages/ProjectsPage.jsx'
 import Skills from './pages/Skills.jsx'
 import BackToTop from './components/BackToTop.jsx'
 
+import PageMetadata from './components/PageMetadata.jsx'
 import './App.css'
 
 function App() {
     return (
         <>
             <ScrollManager />
+            <PageMetadata />
             
             <Navbar />
 
