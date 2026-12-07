@@ -82,3 +82,28 @@
     font-family: monospace;
     font-size: 14px;
 }
+/* Portrait layout */
+.hero-container {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 320px);
+    align-items: center;
+    gap: clamp(24px, 4vw, 56px);
+}
+
+.hero-copy { min-width: 0; }
+
+.hero-portrait {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    border-radius: 18px;
+    border: 1px solid var(--accent);
+    box-shadow: 0 12px 36px var(--accent-glow);
+    justify-self: center;
+}
+
+@media (max-width: 900px) {
+    .hero-container { grid-template-columns: minmax(0, 1fr); }
+    .hero-portrait { grid-row: 1; max-width: 220px; }
+}
