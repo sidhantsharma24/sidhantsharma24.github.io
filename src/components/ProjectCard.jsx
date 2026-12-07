@@ -1,42 +1,68 @@
+import { Link } from 'react-router-dom'
 import './ProjectCard.css'
 
-function ProjectCard({ project }) {
+function ProjectCard({ project, flagship = false }) {
+
     return (
-        <article className={`project-card ${project.featured ? 'featured' : ''}`}>
+        <Link
+            to={project.path}
+            className={`project-card${flagship ? ' flagship' : ''}`}
+        >
 
-            <div className="project-header">
-                <span className="project-category">
+            <div className="project-card-cover">
+
+                {project.cover ? (
+                    <img
+                        src={project.cover}
+                        alt=""
+                        loading="lazy"
+                    />
+                ) : (
+                    <div className="project-card-placeholder">
+                        {project.title}
+                    </div>
+                )}
+
+                <span className="project-card-status">
+                    {project.status}
+                </span>
+
+            </div>
+
+            <div className="project-card-content">
+
+                <span className="project-card-category">
                     {project.category}
+                    {project.year && ` · ${project.year}`}
                 </span>
 
-                <span className="project-year">
-                    {project.year}
-                </span>
-            </div>
+                <h2>{project.title}</h2>
 
-            {project.featured && (
-                <span className="featured-badge">
-                    Featured Project
-                </span>
-            )}
+                <p>{project.description}</p>
 
-            <h3 className="project-title">
-                {project.title}
-            </h3>
+                <div className="project-card-technologies">
+                    {project.technologies.map(technology => (
+                        <span key={technology}>
+                            {technology}
+                        </span>
+                    ))}
+                </div>
 
-            <p className="project-description">
-                {project.description}
-            </p>
+                <div className="project-card-bottom">
 
-            <div className="project-technologies">
-                {project.technologies.map((technology) => (
-                    <span key={technology} className="technology-tag">
-                        {technology}
+                    <span className="project-card-type">
+                        {project.type}
                     </span>
-                ))}
+
+                    <span className="project-card-arrow">
+                        ↗
+                    </span>
+
+                </div>
+
             </div>
 
-        </article>
+        </Link>
     )
 }
 

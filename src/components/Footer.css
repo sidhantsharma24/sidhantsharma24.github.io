@@ -1,6 +1,9 @@
 .footer {
     border-top: 1px solid var(--border);
     padding: 40px 0;
+    background-color: var(--footer-bg);
+    margin-top: auto;
+    color: var(--text-secondary)
 }
 
 .footer-container {
@@ -53,3 +56,4 @@
         flex-direction: column;
     }
 }
+

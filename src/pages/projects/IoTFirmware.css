@@ -1,0 +1,139 @@
+/* Firmware target */
+
+.iot-target {
+    margin-top: 32px;
+    padding: 32px;
+
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 10px;
+}
+
+.iot-target-label {
+    font-family: monospace;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    color: var(--accent);
+}
+
+.iot-target h3 {
+    margin: 20px 0 28px;
+    font-family: monospace;
+    font-size: clamp(20px, 3vw, 28px);
+}
+
+.iot-target-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.iot-target-details div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.iot-target-details span {
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.iot-target-details strong {
+    font-size: 16px;
+    color: var(--text-primary);
+}
+
+
+/* Research statistics */
+
+.iot-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin: 40px 0;
+}
+
+.iot-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+
+    padding: 32px 20px;
+
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    text-align: center;
+}
+
+.iot-stat strong {
+    font-family: monospace;
+    font-size: 48px;
+    color: var(--accent);
+}
+
+.iot-stat span {
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+.iot-findings-note {
+    padding: 20px 24px;
+    border-left: 3px solid var(--accent);
+    background-color: var(--bg-secondary);
+    border-radius: 4px;
+}
+
+
+/* Individual contributions */
+
+.iot-contributions {
+    padding: 32px;
+
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.iot-contributions ul {
+    padding-left: 24px;
+    margin: 0;
+}
+
+.iot-contributions li {
+    margin-bottom: 18px;
+    font-size: 17px;
+    line-height: 1.8;
+    color: var(--text-secondary);
+}
+
+.iot-contributions li:last-child {
+    margin-bottom: 0;
+}
+
+.iot-contributions li::marker {
+    color: var(--accent);
+}
+
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+
+    .iot-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .iot-target-details {
+        grid-template-columns: 1fr;
+    }
+
+    .iot-target,
+    .iot-contributions {
+        padding: 24px;
+    }
+}

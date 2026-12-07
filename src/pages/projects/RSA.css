@@ -1,0 +1,157 @@
+/* Mathematical foundations */
+
+.rsa-equations {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 32px;
+}
+
+.rsa-equation {
+    padding: 32px;
+
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    transition: border-color 0.2s ease;
+}
+
+.rsa-equation:hover {
+    border-color: var(--accent);
+}
+
+.rsa-equation > span {
+    color: var(--accent);
+    font-family: monospace;
+    font-size: 12px;
+}
+
+.rsa-equation h3 {
+    font-family: monospace;
+    font-size: clamp(18px, 3vw, 28px);
+    font-weight: 500;
+    color: var(--text-primary);
+    margin: 24px 0;
+}
+
+.rsa-equation p {
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+
+/* Terminal demonstration */
+
+.rsa-terminal {
+    background-color: #0c0c0c;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+
+    margin: 32px 0;
+}
+
+.rsa-terminal-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 16px 24px;
+
+    background-color: #202020;
+    border-bottom: 1px solid #333;
+
+    color: #bcbcbc;
+    font-family: monospace;
+    font-size: 13px;
+}
+
+.rsa-terminal-dot {
+    width: 10px;
+    height: 10px;
+
+    background-color: #4ade80;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(74, 222, 128, 0.4);
+}
+
+.rsa-terminal pre {
+    padding: 32px;
+    margin: 0;
+
+    color: #4ade80;
+    font-family: monospace;
+    font-size: 14px;
+    line-height: 1.9;
+
+    overflow-x: auto;
+}
+
+
+/* Generated files */
+
+.rsa-output-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.rsa-output {
+    padding: 28px;
+
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.rsa-output > span {
+    color: var(--accent);
+    font-family: monospace;
+    font-size: 12px;
+}
+
+.rsa-output h3 {
+    font-family: monospace;
+    color: var(--text-primary);
+    font-size: 24px;
+}
+
+.rsa-output p {
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+
+/* Security disclaimer */
+
+.rsa-disclaimer {
+    padding: 20px 24px;
+    margin-top: 32px;
+
+    background-color: rgba(245, 158, 11, 0.06);
+    border-left: 3px solid #f59e0b;
+    border-radius: 4px;
+
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+    .rsa-equations,
+    .rsa-output-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .rsa-terminal pre {
+        padding: 20px;
+        font-size: 12px;
+    }
+
+    .rsa-equation {
+        padding: 24px;
+    }
+}

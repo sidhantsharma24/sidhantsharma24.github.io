@@ -1,0 +1,85 @@
+/* Research question */
+
+.des-research-question {
+    margin: 32px 0;
+    padding: 32px;
+
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 8px;
+}
+
+.des-research-question span {
+    font-family: monospace;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    color: var(--accent);
+}
+
+.des-research-question h3 {
+    margin-top: 20px;
+
+    font-size: clamp(20px, 3vw, 28px);
+    font-weight: 500;
+    line-height: 1.5;
+    color: var(--text-primary);
+}
+
+
+/* Cipher statistics */
+
+.des-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+
+    margin: 40px 0;
+}
+
+.des-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+
+    padding: 28px 16px;
+
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    text-align: center;
+}
+
+.des-stat strong {
+    font-family: monospace;
+    font-size: 42px;
+    color: var(--accent);
+}
+
+.des-stat span {
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+
+/* Mangler function diagram */
+
+.des-diagram {
+    max-width: 850px;
+    margin: 48px auto;
+}
+
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+    .des-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .des-research-question {
+        padding: 24px;
+    }
+}

@@ -1,26 +1,46 @@
+import { Routes, Route } from 'react-router-dom'
+import ProjectDetail from './pages/ProjectDetail.jsx'
 import Navbar from './components/Navbar.jsx'
-import Hero from './components/Hero.jsx'
-import About from './components/About.jsx'
-import Projects from './components/Projects.jsx'
-import Credentials from './components/Credentials.jsx'
-import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
+import ScrollManager from './components/ScrollManager.jsx'
+import Home from './pages/Home.jsx'
+import ProjectsPage from './pages/ProjectsPage.jsx'
+import Skills from './pages/Skills.jsx'
+import BackToTop from './components/BackToTop.jsx'
+
 import './App.css'
 
 function App() {
     return (
         <>
+            <ScrollManager />
+            
             <Navbar />
 
             <main>
-                <Hero />
-                <About />
-                <Projects />
-                <Credentials />
-                <Contact />
+                <Routes>
+                    <Route path="/" element={<Home />} />
+
+                    <Route
+                        path="/projects"
+                        element={<ProjectsPage />}
+                    />
+
+                    <Route
+                        path="/skills"
+                        element={<Skills />}
+                    />
+
+                    <Route
+                        path='/projects/:projectId'
+                        element={<ProjectDetail />}
+                    />
+                </Routes>
             </main>
 
             <Footer />
+
+            <BackToTop />
         </>
     )
 }

@@ -1,0 +1,136 @@
+.projects-page {
+    padding: 80px 0;
+}
+
+.projects-page-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+
+/* Page header */
+
+.projects-page-header {
+    margin-bottom: 60px;
+}
+
+.projects-page-eyebrow {
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.projects-page-header h1 {
+    font-size: clamp(48px, 7vw, 88px);
+    line-height: 1.1;
+    margin: 16px 0 24px;
+}
+
+.projects-page-header h1 span {
+    color: var(--accent);
+}
+
+.projects-page-header p {
+    max-width: 650px;
+    color: var(--text-secondary);
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
+/* Project grid */
+
+.projects-page-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+}
+
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+    .projects-page {
+        padding: 64px 0;
+    }
+
+    .projects-page-container {
+        padding: 0 24px;
+    }
+
+    .projects-page-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .projects-page-header {
+        margin-bottom: 40px;
+    }
+}
+
+/* Project metadata */
+
+.project-detail-meta {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px;
+
+    padding: 36px 0;
+    margin: 16px 0 64px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.project-meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.project-meta-label {
+    color: var(--text-secondary);
+
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.project-meta-value {
+    color: var(--text-primary);
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.project-meta-technologies {
+    grid-column: 1 / -1;
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.project-meta-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.project-meta-tags span {
+    padding: 8px 14px;
+
+    border: 1px solid var(--border);
+    border-radius: 5px;
+
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .project-detail-meta {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+    }
+}

@@ -1,0 +1,129 @@
+/* Development status */
+
+.pm-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px 20px;
+    margin-top: 16px;
+
+    background-color: rgba(245, 158, 11, 0.08);
+    border: 1px solid rgba(245, 158, 11, 0.25);
+    border-radius: 8px;
+
+    color: #f59e0b;
+    font-family: monospace;
+    font-size: 14px;
+}
+
+.pm-status-dot {
+    width: 8px;
+    height: 8px;
+
+    background-color: #f59e0b;
+    border-radius: 50%;
+
+    box-shadow: 0 0 12px rgba(245, 158, 11, 0.6);
+}
+
+
+/* Development roadmap */
+
+.pm-roadmap {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+
+    margin: 32px 0;
+}
+
+.pm-roadmap-item {
+    padding: 28px;
+
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.pm-roadmap-item > span {
+    font-family: monospace;
+    font-size: 14px;
+    color: var(--accent);
+}
+
+.pm-roadmap-item h3 {
+    margin: 16px 0;
+    color: var(--text-primary);
+}
+
+.pm-roadmap-item p {
+    margin-bottom: 0;
+    font-size: 15px;
+}
+
+
+/* Development disclaimer */
+
+.pm-disclaimer {
+    padding: 20px 24px;
+
+    background-color: rgba(245, 158, 11, 0.06);
+    border-left: 3px solid #f59e0b;
+    border-radius: 4px;
+}
+
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+    .pm-roadmap {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Vault lifecycle */
+
+.pm-architecture {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 12px;
+    padding: 40px 24px;
+    margin: 32px 0;
+
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.pm-architecture-node {
+    width: 100%;
+    max-width: 340px;
+    box-sizing: border-box;
+
+    padding: 18px 24px;
+
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    color: var(--text-primary);
+    font-family: monospace;
+    font-size: clamp(13px, 2vw, 16px);
+    text-align: center;
+
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.pm-architecture-node:hover {
+    border-color: var(--accent);
+    box-shadow: 0 0 20px var(--accent-glow);
+}
+
+.pm-architecture-arrow {
+    color: var(--accent);
+    font-size: 24px;
+}

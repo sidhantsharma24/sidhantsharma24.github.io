@@ -1,20 +1,40 @@
+import { Link, NavLink } from 'react-router-dom'
 import './Navbar.css'
+import ThemeSelector from './ThemeSelector'
 
 function Navbar() {
     return (
         <header className="navbar">
             <nav className="nav-container">
 
-                <a href="#home" className="nav-brand">
+                <Link to="/" className="nav-brand">
                     SS
-                </a>
+                </Link>
 
                 <ul className="nav-links">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#contact">Contact</a></li>
+                    <li>
+                        <NavLink to="/" end>Home</NavLink>
+                    </li>
+
+                    <li>
+                        <Link to="/#about">About</Link>
+                    </li>
+
+                    <li>
+                        <NavLink to="/projects">Projects</NavLink>
+                    </li>
+
+                    <li>
+                        <NavLink to="/skills">Skills</NavLink>
+                    </li>
+
+                    <li>
+                        <Link to="/#contact">Contact</Link>
+                    </li>
+
+                    <li>
+                        <ThemeSelector />
+                    </li>
                 </ul>
 
             </nav>

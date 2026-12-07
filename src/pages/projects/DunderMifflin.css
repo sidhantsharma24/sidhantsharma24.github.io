@@ -1,0 +1,617 @@
+.dm-content {
+    margin-top: 80px;
+}
+
+.dm-section {
+    padding: 56px 0;
+    border-top: 1px solid var(--border);
+}
+
+.dm-section-label {
+    display: block;
+
+    color: var(--accent);
+    font-family: monospace;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+
+    margin-bottom: 20px;
+}
+
+.dm-section h2 {
+    font-size: clamp(28px, 4vw, 42px);
+    line-height: 1.2;
+
+    color: var(--text-primary);
+
+    margin-bottom: 28px;
+}
+
+.dm-section p {
+    max-width: 850px;
+
+    font-size: 17px;
+    line-height: 1.9;
+    color: var(--text-secondary);
+
+    margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+    .dm-content {
+        margin-top: 48px;
+    }
+
+    .dm-section {
+        padding: 40px 0;
+    }
+
+    .dm-section p {
+        font-size: 16px;
+    }
+}
+
+.dm-section h3 {
+    font-size: 26px;
+    color: var(--text-primary);
+    margin-top: 48px;
+    margin-bottom: 24px;
+}
+
+/* Architecture diagram placeholder */
+
+.dm-diagram-placeholder {
+    min-height: 360px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--bg-secondary);
+    border: 1px dashed var(--border);
+    border-radius: 12px;
+
+    padding: 32px;
+    margin: 40px 0;
+
+    text-align: center;
+}
+
+.dm-diagram-placeholder span {
+    font-family: monospace;
+    font-size: 18px;
+    color: var(--text-primary);
+}
+
+.dm-diagram-placeholder p {
+    font-size: 14px;
+    margin-top: 12px;
+    margin-bottom: 0;
+}
+
+/* Infrastructure feature cards */
+
+.dm-feature-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.dm-feature {
+    padding: 28px;
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    transition: border-color 0.25s ease;
+}
+
+.dm-feature:hover {
+    border-color: var(--accent);
+}
+
+.dm-feature h4 {
+    font-size: 20px;
+    color: var(--text-primary);
+    margin-bottom: 16px;
+}
+
+.dm-feature p {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+    .dm-feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dm-diagram-placeholder {
+        min-height: 240px;
+    }
+
+    .dm-feature {
+        padding: 24px;
+    }
+}
+
+/* Active Directory domain banner */
+
+.dm-domain-banner {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    padding: 32px;
+    margin: 40px 0;
+
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 8px;
+}
+
+.dm-domain-banner span {
+    font-family: monospace;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    color: var(--text-secondary);
+}
+
+.dm-domain-banner code {
+    font-size: clamp(18px, 3vw, 28px);
+    color: var(--text-primary);
+    overflow-wrap: anywhere;
+}
+
+/* Enterprise administration capabilities */
+
+.dm-capabilities {
+    display: flex;
+    flex-direction: column;
+}
+
+.dm-capability {
+    display: grid;
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 24px;
+
+    padding: 32px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.dm-capability:last-child {
+    border-bottom: none;
+}
+
+.dm-capability-number {
+    font-family: monospace;
+    font-size: 24px;
+    color: var(--accent);
+}
+
+.dm-capability h3 {
+    font-size: 22px;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.dm-capability p {
+    font-size: 16px;
+    margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+    .dm-capability {
+        grid-template-columns: 36px minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .dm-capability-number {
+        font-size: 18px;
+    }
+
+    .dm-domain-banner {
+        padding: 24px;
+    }
+}
+
+/* Functional demonstration */
+
+.dm-scenario {
+    margin-top: 56px;
+    padding: 40px;
+
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.dm-scenario-label {
+    font-family: monospace;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    color: var(--accent);
+}
+
+.dm-scenario h3 {
+    font-size: clamp(24px, 3vw, 32px);
+    margin-top: 20px;
+    margin-bottom: 24px;
+}
+
+/* Email delivery flow */
+
+.dm-mail-flow {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+
+    margin: 40px 0;
+    padding: 32px;
+
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.dm-mail-flow code {
+    padding: 12px 20px;
+
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+
+    color: var(--text-primary);
+    font-size: 14px;
+    overflow-wrap: anywhere;
+    text-align: center;
+}
+
+.dm-mail-flow > span {
+    font-size: 24px;
+    color: var(--accent);
+}
+
+.dm-mail-recipients {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* Demonstration screenshots */
+
+.dm-media-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin: 32px 0;
+}
+
+.dm-media-placeholder {
+    aspect-ratio: 16 / 9;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--bg-primary);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+
+    color: var(--text-secondary);
+    font-family: monospace;
+    font-size: 14px;
+    text-align: center;
+    padding: 16px;
+}
+
+.dm-section .dm-caption {
+    max-width: none;
+    font-size: 13px;
+    text-align: center;
+    color: var(--text-secondary);
+    margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+    .dm-scenario {
+        padding: 24px;
+    }
+
+    .dm-media-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dm-mail-flow {
+        padding: 16px;
+    }
+
+    .dm-mail-flow code {
+        font-size: 12px;
+    }
+}
+
+/* Detection engineering pipeline */
+
+.dm-detection-flow {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+
+    margin: 40px 0;
+}
+
+.dm-detection-stage {
+    width: 100%;
+    max-width: 500px;
+    padding: 24px;
+
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    text-align: center;
+}
+
+.dm-detection-stage > span {
+    font-family: monospace;
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: var(--accent);
+}
+
+.dm-detection-stage h4 {
+    font-size: 20px;
+    margin: 12px 0;
+}
+
+.dm-detection-stage p {
+    font-size: 14px;
+    margin: 0;
+}
+
+.dm-flow-arrow {
+    color: var(--accent);
+    font-size: 24px;
+}
+
+.dm-detection-alert {
+    border-color: var(--accent);
+    background-color: rgba(218, 62, 62, 0.06);
+}
+
+/* Detection metrics */
+
+.dm-detection-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin: 40px 0;
+}
+
+.dm-detection-metrics > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+
+    padding: 24px 16px;
+
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    text-align: center;
+}
+
+.dm-detection-metrics strong {
+    color: var(--accent);
+    font-size: 36px;
+    font-family: monospace;
+}
+
+.dm-detection-metrics span {
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .dm-detection-metrics {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .dm-detection-stage {
+        padding: 20px;
+    }
+}
+
+/* Hybrid identity namespace */
+
+.dm-identity-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+
+    margin: 32px 0;
+}
+
+.dm-identity-item {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    padding: 24px 28px;
+
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 8px;
+}
+
+.dm-identity-item span {
+    font-family: monospace;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+
+    color: var(--text-secondary);
+}
+
+.dm-identity-item code {
+    font-size: clamp(14px, 2vw, 20px);
+    color: var(--text-primary);
+    overflow-wrap: anywhere;
+}
+
+
+/* Video demonstration placeholder */
+
+.dm-video-placeholder {
+    aspect-ratio: 16 / 9;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+
+    margin: 32px 0;
+    padding: 24px;
+
+    background-color: var(--bg-primary);
+    border: 1px dashed var(--border);
+    border-radius: 10px;
+
+    text-align: center;
+}
+
+.dm-play-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 64px;
+    height: 64px;
+
+    border: 1px solid var(--accent);
+    border-radius: 50%;
+
+    color: var(--accent);
+    font-size: 24px;
+}
+
+.dm-video-placeholder h4 {
+    font-size: 20px;
+    color: var(--text-primary);
+}
+
+.dm-video-placeholder p {
+    font-size: 14px;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .dm-identity-item {
+        padding: 20px;
+    }
+
+    .dm-video-placeholder {
+        aspect-ratio: auto;
+        min-height: 240px;
+    }
+}
+
+/* Project media */
+
+.dm-figure {
+    width: 100%;
+    min-width: 0;
+    margin: 40px 0;
+}
+
+.dm-figure img,
+.dm-figure video {
+    display: block;
+
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+
+    box-sizing: border-box;
+
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.dm-figure figcaption {
+    margin-top: 16px;
+
+    font-size: 13px;
+    line-height: 1.6;
+    text-align: center;
+    color: var(--text-secondary);
+}
+
+.dm-media-grid .dm-figure {
+    margin: 0;
+}
+
+.dm-scenario {
+    min-width: 0;
+}
+
+.dm-media-grid {
+    align-items: start;
+}
+
+/* Project documentation */
+
+.dm-repository {
+    padding: 40px;
+    margin-top: 32px;
+
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.dm-repository-status {
+    font-family: monospace;
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: var(--accent);
+}
+
+.dm-repository h3 {
+    font-family: monospace;
+    font-size: clamp(18px, 3vw, 26px);
+    overflow-wrap: anywhere;
+    margin-top: 24px;
+    margin-bottom: 16px;
+}
+
+.dm-repository-pending {
+    display: inline-block;
+    padding: 14px 24px;
+    margin-top: 16px;
+
+    border: 1px solid var(--border);
+    border-radius: 6px;
+
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .dm-repository {
+        padding: 24px;
+    }
+}

@@ -1,4 +1,5 @@
 import './Footer.css'
+import { Link } from 'react-router-dom'
 
 function Footer() {
     return (
@@ -6,13 +7,20 @@ function Footer() {
             <div className="footer-container">
 
                 <div className="footer-top">
-                    <a href="#home" className="footer-logo">
+                    <Link to="/" className="footer-logo">
                         SS
-                    </a>
+                    </Link>
 
-                    <a href="#home" className="back-to-top">
+                    <button
+                        type="button"
+                        className="back-to-top"
+                        onClick={() => window.scrollTo({
+                            top: 0,
+                            behavior: 'smooth'
+                        })}
+                    >
                         Back to top ↑
-                    </a>
+                    </button>
                 </div>
 
                 <div className="footer-bottom">

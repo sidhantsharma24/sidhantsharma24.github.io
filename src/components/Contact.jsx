@@ -25,14 +25,14 @@ function Contact() {
                 <div className="contact-links">
 
                     <a
-                        href="mailto:YOUR_EMAIL"
+                        href="mailto:sidhant1541@gmail.com"
                         className="contact-button primary"
                     >
                         Email Me ↗
                     </a>
 
                     <a
-                        href="YOUR_LINKEDIN_URL"
+                        href="https://www.linkedin.com/in/sidhantsharma24"
                         className="contact-button"
                         target="_blank"
                         rel="noopener noreferrer"
@@ -41,7 +41,7 @@ function Contact() {
                     </a>
 
                     <a
-                        href="YOUR_GITHUB_URL"
+                        href="https://github.com/sidhantsharma24"
                         className="contact-button"
                         target="_blank"
                         rel="noopener noreferrer"

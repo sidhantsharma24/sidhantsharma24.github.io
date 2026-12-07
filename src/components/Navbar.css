@@ -2,10 +2,16 @@
     position: sticky;
     top: 0;
     z-index: 1000;
-    background-color: rgba(0, 0, 0, 0.55);
-    backdrop-filter: blur(20px) saturate(180%);
-    -webkit-backdrop-filter: blur(20px) saturate(180%);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.0.08);
+
+    background: var(--glass-bg);
+
+    backdrop-filter: saturate(180%) blur(var(--glass-blur));    
+    -webkit-backdrop-filter: saturate(180%) blur(var(--glass-blur));
+
+    border-bottom: 1px solid var(--navbar-border);
+
+    transition: background-color 0.3s ease,
+                border-color 0.3s ease;
 }
 
 .nav-container {
@@ -18,24 +24,81 @@
     align-items: center;
 }
 
+/* Brand */
+
 .nav-brand {
     font-size: 24px;
     font-weight: bold;
     color: var(--accent);
+
+    text-shadow: 0 0 12px var(--accent-glow)
 }
+
+/* Navigation links */
 
 .nav-links {
     display: flex;
     gap: 32px;
+    align-items: center;
     list-style: none;
 }
 
 .nav-links a {
-    color: var(--text-secondary);
-    transition: color 0.2s ease;
+    position: relative;
+    isolation: isolate;
+
+    color: var(--navbar-text);
+    font-weight: 400;
+    cursor: pointer;
+
+    transition:
+        color 0.2s ease,
+        text-shadow 0.25s ease;
 }
 
+/* Ambient glow */
+
+.nav-links a::before {
+    content: '';
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    width: 120%;
+    height: 200%;
+
+    background: var(--accent-glow);
+    filter: blur(20px);
+
+    transform: translate(-50%, -50%);
+
+    opacity: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    transition: opacity 0.3s ease;
+}
+
+/* Hover, focus and active states */
+
 .nav-links a:hover,
-.nav-links a:focus-visible {
+.nav-links a:focus-visible,
+.nav-links a.active {
     color: var(--accent);
+
+    text-shadow: 0 0 12px var(--accent-glow)
+}
+
+.nav-links a:hover::before,
+.nav-links a:focus-visible::before,
+.nav-links a.active::before {
+    opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nav-links a,
+    .nav-links a::before {
+        transition: none;
+    }
 }

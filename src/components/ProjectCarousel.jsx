@@ -1,22 +1,27 @@
 import { useState } from 'react'
 import projects from '../data/projects.js'
 import './ProjectCarousel.css'
+import { Link } from 'react-router-dom'
+
+const featuredProjects = projects.filter(
+    project => project.featured
+)
 
 function ProjectCarousel() {
 
     const [activeIndex, setActiveIndex] = useState(0)
     const [isPaused, setIsPaused] = useState(false)
-    const activeProject = projects[activeIndex]
+    const activeProject = featuredProjects[activeIndex]
 
     function nextSlide() {
         setActiveIndex((previous) =>
-            (previous + 1) % projects.length
+            (previous + 1) % featuredProjects.length
         )
     }
 
     function previousSlide() {
         setActiveIndex((previous) =>
-            (previous - 1 + projects.length) % projects.length
+            (previous - 1 + featuredProjects.length) % featuredProjects.length
         )
     }
 
@@ -24,17 +29,17 @@ function ProjectCarousel() {
     return (
         <div className="project-carousel" >
             
-            <article
+            <Link
+                to={activeProject.path}
                 key={activeProject.id}
                 className="carousel-slide"
-                onMouseEnter={() => setIsPaused(true)} 
+                onMouseEnter={() => setIsPaused(true)}
                 onMouseLeave={() => setIsPaused(false)}
                 style={{
                     backgroundImage: activeProject.cover
                         ? `url("${activeProject.cover}")`
                         : 'none'
                 }}
-                
             >
                 <div className="carousel-overlay">
 
@@ -59,7 +64,7 @@ function ProjectCarousel() {
                     </div>
 
                 </div>
-            </article>
+            </Link>
 
             <div className="carousel-controls">
                 
@@ -74,7 +79,7 @@ function ProjectCarousel() {
                 <span className="carousel-counter">
                     {String(activeIndex + 1).padStart(2, '0')}
                     {' / '}
-                    {String(projects.length).padStart(2, '0')}
+                    {String(featuredProjects.length).padStart(2, '0')}
                 </span>
 
                 <button
@@ -88,7 +93,7 @@ function ProjectCarousel() {
             </div>
 
             <div className="carousel-tabs">
-                {projects.map((project, index) => (
+                {featuredProjects.map((project, index) => (
                     <button
                         type="button"
                         key={project.id}

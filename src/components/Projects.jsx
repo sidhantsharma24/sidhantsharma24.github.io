@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import ProjectCarousel from './ProjectCarousel.jsx'
 import './Projects.css'
 
@@ -15,6 +16,15 @@ function Projects() {
                 </div>
 
                 <ProjectCarousel />
+
+                <div className="projects-footer">
+                    <Link
+                        to="/projects"
+                        className="view-all-projects"
+                    >
+                        View All Projects <span>→</span>
+                    </Link>
+                </div>
 
             </div>
         </section>
