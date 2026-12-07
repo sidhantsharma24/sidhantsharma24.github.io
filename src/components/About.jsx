@@ -1,72 +1,76 @@
 import './About.css'
+import { useTranslation } from 'react-i18next'
 
 function About() {
+
+    const { t } = useTranslation()
+
     return (
         <section id="about" className="about">
             <div className="about-container">
 
                 <div className="section-heading">
-                    <span className="section-label">01 / Background</span>
-                    <h2>About Me</h2>
+                    <span className="section-label">
+                        {t('about.label')}
+                    </span>
+
+                    <h2>{t('about.title')}</h2>
                 </div>
 
                 <div className="about-grid">
 
                     <div className="about-text">
-                        <p>
-                            I'm a cybersecurity and IT enthusiast based in
-                            Montréal, Canada, with a Master's degree in
-                            Information Systems Security from Concordia
-                            University.
-                        </p>
 
-                        <p>
-                            My technical interests span operating systems,
-                            computer networks, enterprise infrastructure,
-                            malware analysis, reverse engineering and
-                            digital forensics.
-                        </p>
+                        <p>{t('about.paragraph1')}</p>
 
-                        <p>
-                            I enjoy understanding how technology works
-                            beneath the surface, from low-level programming
-                            and memory management to enterprise identity
-                            systems and security monitoring.
-                        </p>
+                        <p>{t('about.paragraph2')}</p>
 
-                        <p>
-                            Through independent projects and hands-on
-                            experimentation, I cotinue to develop my
-                            technical skills by designing, deploying,
-                            securing and troubleshooting real-world
-                            IT environments.
-                        </p>
+                        <p>{t('about.paragraph3')}</p>
+
+                        <p>{t('about.paragraph4')}</p>
+
                     </div>
 
                     <div className="about-details">
 
                         <div className="detail-item">
-                            <span className="detail-label">Education</span>
-                            <h3>M.Eng. Information Systems Security</h3>
-                            <p>Concordia University, 2025</p>
+                            <span className="detail-label">
+                                {t('about.education')}
+                            </span>
+
+                            <h3>{t('about.degree')}</h3>
+
+                            <p>{t('about.university')}</p>
                         </div>
 
                         <div className="detail-item">
-                            <span className="detail-label">Certification</span>
+                            <span className="detail-label">
+                                {t('about.certification')}
+                            </span>
+
                             <h3>CompTIA Security+</h3>
+
                             <p>SY0-701 · 2026</p>
                         </div>
 
                         <div className="detail-item">
-                            <span className="detail-label">Location</span>
+                            <span className="detail-label">
+                                {t('about.location')}
+                            </span>
+
                             <h3>Montréal, Québec</h3>
+
                             <p>Canada</p>
                         </div>
 
                         <div className="detail-item">
-                            <span className="detail-label">Languages</span>
-                            <h3>English & French</h3>
-                            <p>Hindi & Punjabi</p>
+                            <span className="detail-label">
+                                {t('about.languages')}
+                            </span>
+
+                            <h3>{t('about.primaryLanguages')}</h3>
+
+                            <p>{t('about.otherLanguages')}</p>
                         </div>
 
                     </div>

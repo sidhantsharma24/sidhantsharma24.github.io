@@ -1,26 +1,25 @@
 import './Contact.css'
+import { useTranslation } from 'react-i18next'
 
 function Contact() {
+
+    const { t } = useTranslation()
+
     return (
         <section id="contact" className="contact">
             <div className="contact-container">
 
                 <span className="section-label">
-                    04 / Contact
+                    {t('contact.label')}
                 </span>
 
-                <h2>Let's connect<span>.</span></h2>
+                <h2>
+                    {t('contact.title')}<span>.</span>
+                </h2>
 
-                <p>
-                    I'm open to opportunities in cybersecurity,
-                    IT infrastructure and systems administration.
-                </p>
+                <p>{t('contact.paragraph1')}</p>
 
-                <p>
-                    Whether you'd like to discuss a professional
-                    opportunity or a technical project, feel free
-                    to reach out.
-                </p>
+                <p>{t('contact.paragraph2')}</p>
 
                 <div className="contact-links">
 
@@ -28,7 +27,7 @@ function Contact() {
                         href="mailto:sidhant1541@gmail.com"
                         className="contact-button primary"
                     >
-                        Email Me ↗
+                        {t('contact.email')} ↗
                     </a>
 
                     <a

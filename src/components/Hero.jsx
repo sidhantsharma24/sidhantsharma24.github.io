@@ -1,13 +1,17 @@
 import './Hero.css'
 import { Link } from 'react-router-dom'
+import { useTranslation } from 'react-i18next'
 
 function Hero() {
+
+    const { t } = useTranslation()
+
     return (
         <section id="home" className="hero">
             <div className="hero-container">
 
                 <span className="hero-greeting">
-                    Hello, I'm
+                    {t('hero.greeting')}
                 </span>
 
                 <h1 className="hero-name">
@@ -15,29 +19,25 @@ function Hero() {
                 </h1>
 
                 <h2 className="hero-title">
-                    Cybersecurity & IT Infrastructure
+                    {t('hero.title')}
                 </h2>
 
                 <p className="hero-description">
-                    M.Eng. in Information Systems Security and
-                    CompTIA Security+ certified, with hands-on
-                    experience in enterprise IT infrastructure,
-                    system administration, hybrid identity
-                    management and cybersecurity.
+                    {t('hero.description')}
                 </p>
 
                 <div className="hero-buttons">
                     <Link to="/projects" className="btn btn-primary">
-                        View Projects
+                        {t('hero.viewProjects')}
                     </Link>
 
                     <Link to="/#contact" className="btn btn-secondary">
-                        Contact Me
+                        {t('hero.contactMe')}
                     </Link>
                 </div>
 
                 <div className="hero-location">
-                    Based in Montréal, Canada
+                    {t('hero.location')}
                 </div>
 
             </div>

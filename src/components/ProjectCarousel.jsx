@@ -1,13 +1,20 @@
 import { useState } from 'react'
-import projects from '../data/projects.js'
+import useProjects from '../hooks/useProjects.js'
+import { useTranslation } from 'react-i18next'
 import './ProjectCarousel.css'
 import { Link } from 'react-router-dom'
 
-const featuredProjects = projects.filter(
-    project => project.featured
-)
+
 
 function ProjectCarousel() {
+
+    const { t } = useTranslation('projects')
+
+    const projects = useProjects()
+
+    const featuredProjects = projects.filter(
+        project => project.featured
+    )
 
     const [activeIndex, setActiveIndex] = useState(0)
     const [isPaused, setIsPaused] = useState(false)
@@ -58,7 +65,7 @@ function ProjectCarousel() {
                         </p>
 
                         <span className="carousel-link">
-                            Explore Project →
+                            {t('featured.explore')} →
                         </span>
 
                     </div>
@@ -71,7 +78,7 @@ function ProjectCarousel() {
                  <button
                     type="button"
                     onClick={previousSlide}
-                    aria-label="Previous project"
+                    aria-label={t('featured.previous')}
                  >
                     ←
     </button>
@@ -85,7 +92,7 @@ function ProjectCarousel() {
                 <button
                     type="button"
                     onClick={nextSlide}
-                    aria-label="Next project"
+                    aria-label={t('featured.next')}
                 >
                     →
                 </button>

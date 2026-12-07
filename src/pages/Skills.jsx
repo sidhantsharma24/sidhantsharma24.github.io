@@ -1,7 +1,13 @@
-import skills from '../data/skills.js'
+import useSkills from '../hooks/useSkills.js'
+import { useTranslation } from 'react-i18next'
 import './Skills.css'
 
 function Skills() {
+
+    const { t } = useTranslation()
+
+    const skills = useSkills()
+
     return (
         <main className="skills-page">
 
@@ -10,12 +16,11 @@ function Skills() {
                 <header className="skills-page-header">
 
                     <h1>
-                        Skills<span>.</span>
+                        {t('skills.title')}<span>.</span>
                     </h1>
 
                     <p>
-                        Technical skills developed through academic research,
-                        hands-on projects and independent experimentation.
+                        {t('skills.description')}
                     </p>
 
                 </header>

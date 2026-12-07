@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next'
 import './DunderMifflin.css'
 import './MalwareAnalysis.css'
 import './Pmanage.css'
@@ -5,107 +6,62 @@ import './Pmanage.css'
  
 
 function Pmanage() {
+    const { t } = useTranslation('caseStudies')
+
     return (
         <div className="dm-content">
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    01 / Overview
-                </span>
+                <span className="dm-section-label">{t('Pmanage.t000')}</span>
 
-                <h2>Credential Management from the Ground Up.</h2>
+                <h2>{t('Pmanage.t001')}</h2>
 
-                <p>
-                    Pmanage is an independent systems programming
-                    project focused on developing a lightweight
-                    password management utility in C.
-                </p>
+                <p>{t('Pmanage.t002')}</p>
 
-                <p>
-                    Built from scratch, the project implements a
-                    credential vault with dynamic memory allocation,
-                    structured credential records, binary file
-                    persistence and defensive error handling.
-                    It serves as a practical exploration of low-level
-                    software development and secure application design.
-                </p>
+                <p>{t('Pmanage.t003')}</p>
 
                 <div className="pm-status">
-                    <span className="pm-status-dot" />
-                    Currently in development
-                </div>
+                    <span className="pm-status-dot" />{t('Pmanage.t004')}</div>
 
             </section>
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    02 / Technical Implementation
-                </span>
+                <span className="dm-section-label">{t('Pmanage.t005')}</span>
 
-                <h2>Under the Hood.</h2>
+                <h2>{t('Pmanage.t006')}</h2>
 
                 <div className="dm-feature-grid">
 
                     <div className="dm-feature">
-                        <h4>Dynamic Memory Management</h4>
-                        <p>
-                            Dynamically allocated credential arrays
-                            using calloc(), realloc() and free(),
-                            with automatic capacity expansion and
-                            explicit resource lifecycle management.
-                        </p>
+                        <h4>{t('Pmanage.t007')}</h4>
+                        <p>{t('Pmanage.t008')}</p>
                     </div>
 
                     <div className="dm-feature">
-                        <h4>Custom Data Structures</h4>
-                        <p>
-                            Custom Entry and Vault structures
-                            representing credential records,
-                            metadata, timestamps and dynamically
-                            managed storage.
-                        </p>
+                        <h4>{t('Pmanage.t009')}</h4>
+                        <p>{t('Pmanage.t010')}</p>
                     </div>
 
                     <div className="dm-feature">
-                        <h4>Binary Serialization</h4>
-                        <p>
-                            Persistent storage through binary file
-                            serialization and deserialization using
-                            fread() and fwrite(), with entry counts
-                            stored alongside credential records.
-                        </p>
+                        <h4>{t('Pmanage.t011')}</h4>
+                        <p>{t('Pmanage.t012')}</p>
                     </div>
 
                     <div className="dm-feature">
-                        <h4>Defensive Programming</h4>
-                        <p>
-                            Allocation failure handling, integer
-                            overflow checks, vault size validation
-                            and bounds checking during credential
-                            retrieval.
-                        </p>
+                        <h4>{t('Pmanage.t013')}</h4>
+                        <p>{t('Pmanage.t014')}</p>
                     </div>
 
                     <div className="dm-feature">
-                        <h4>Atomic File Replacement</h4>
-                        <p>
-                            Temporary file-based saving followed
-                            by atomic file replacement using rename(),
-                            reducing the risk of corrupting existing
-                            vault data during failed write operations.
-                        </p>
+                        <h4>{t('Pmanage.t015')}</h4>
+                        <p>{t('Pmanage.t016')}</p>
                     </div>
 
                     <div className="dm-feature">
-                        <h4>Modular Program Architecture</h4>
-                        <p>
-                            Separation of program entry point,
-                            vault implementation and public header
-                            definitions, compiled using the GNU
-                            Compiler Collection on Linux.
-                        </p>
+                        <h4>{t('Pmanage.t017')}</h4>
+                        <p>{t('Pmanage.t018')}</p>
                     </div>
 
                 </div>
@@ -114,18 +70,11 @@ function Pmanage() {
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    03 / Program Architecture
-                </span>
+                <span className="dm-section-label">{t('Pmanage.t019')}</span>
 
-                <h2>The Vault Lifecycle.</h2>
+                <h2>{t('Pmanage.t020')}</h2>
 
-                <p>
-                    The application follows an explicit resource
-                    lifecycle, from memory initialization and
-                    persistent storage loading to credential
-                    manipulation, serialization and memory cleanup.
-                </p>
+                <p>{t('Pmanage.t021')}</p>
 
                 <div className="pm-architecture">
 
@@ -159,106 +108,68 @@ function Pmanage() {
 
                 </div>
 
-                <p>
-                    The underlying vault API currently supports
-                    credential insertion and retrieval. Interactive
-                    integration of these operations into the
-                    application's main execution flow remains
-                    under development.
-                </p>
+                <p>{t('Pmanage.t031')}</p>
 
             </section>
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    04 / Development Roadmap
-                </span>
+                <span className="dm-section-label">{t('Pmanage.t032')}</span>
 
-                <h2>What's Next.</h2>
+                <h2>{t('Pmanage.t033')}</h2>
 
                 <div className="pm-roadmap">
 
                     <div className="pm-roadmap-item">
-                        <span>01 / PLANNED</span>
-                        <h3>Interactive CLI</h3>
-                        <p>
-                            Implementing an interactive menu for
-                            credential creation, retrieval,
-                            modification and deletion.
-                        </p>
+                        <span>{t('Pmanage.t034')}</span>
+                        <h3>{t('Pmanage.t035')}</h3>
+                        <p>{t('Pmanage.t036')}</p>
                     </div>
 
                     <div className="pm-roadmap-item">
-                        <span>02 / PLANNED</span>
-                        <h3>Cryptographic Protection</h3>
-                        <p>
-                            Introducing authenticated encryption
-                            and password-based key derivation using
-                            established cryptographic libraries.
-                        </p>
+                        <span>{t('Pmanage.t037')}</span>
+                        <h3>{t('Pmanage.t038')}</h3>
+                        <p>{t('Pmanage.t039')}</p>
                     </div>
 
                     <div className="pm-roadmap-item">
-                        <span>03 / PLANNED</span>
-                        <h3>Portable Vault Format</h3>
-                        <p>
-                            Designing a versioned, platform-independent
-                            storage format instead of directly
-                            serializing native C structures.
-                        </p>
+                        <span>{t('Pmanage.t040')}</span>
+                        <h3>{t('Pmanage.t041')}</h3>
+                        <p>{t('Pmanage.t042')}</p>
                     </div>
 
                     <div className="pm-roadmap-item">
-                        <span>04 / PLANNED</span>
-                        <h3>Testing & Hardening</h3>
-                        <p>
-                            Expanding input validation, memory safety
-                            testing, sensitive memory handling and
-                            application reliability.
-                        </p>
+                        <span>{t('Pmanage.t043')}</span>
+                        <h3>{t('Pmanage.t044')}</h3>
+                        <p>{t('Pmanage.t045')}</p>
                     </div>
 
                 </div>
 
-                <p className="pm-disclaimer">
-                    Pmanage is an educational project under active
-                    development. The current implementation stores
-                    unencrypted binary credential records and is
-                    not intended for storing real-world passwords.
-                </p>
+                <p className="pm-disclaimer">{t('Pmanage.t046')}</p>
 
             </section>
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    05 / Source Code
-                </span>
+                <span className="dm-section-label">{t('Pmanage.t047')}</span>
 
-                <h2>Explore the Implementation.</h2>
+                <h2>{t('Pmanage.t048')}</h2>
 
                 <div className="dm-repository">
 
-                    <span className="dm-repository-status">
-                        ● IN DEVELOPMENT
-                    </span>
+                    <span className="dm-repository-status">{t('Pmanage.t049')}</span>
 
                     <h3>Pmanage</h3>
 
-                    <p>
-                        A credential management utility built from
-                        scratch in C.
-                    </p>
+                    <p>{t('Pmanage.t051')}</p>
 
                     <a
                         className="ma-report-link"
                         href="https://github.com/sidhantsharma24/Pmanage"
                         target="_blank"
                         rel="noopener noreferrer"
-                    >
-                        View Source Code on GitHub ↗
-                    </a>
+                    >{t('Pmanage.t052')}</a>
 
                 </div>
 

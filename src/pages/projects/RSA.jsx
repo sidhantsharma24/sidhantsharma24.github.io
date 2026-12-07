@@ -1,80 +1,58 @@
+import { useTranslation } from 'react-i18next'
 import './DunderMifflin.css'
 import './MalwareAnalysis.css'
 import './RSA.css'
 
 function RSA() {
+    const { t } = useTranslation('caseStudies')
+
     return (
         <div className="dm-content">
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    01 / Overview
-                </span>
+                <span className="dm-section-label">{t('RSA.t000')}</span>
 
-                <h2>From Mathematics to Implementation.</h2>
+                <h2>{t('RSA.t001')}</h2>
 
-                <p>
-                    An independent implementation of RSA key-pair
-                    generation in C, developed to explore the
-                    mathematical foundations of asymmetric
-                    cryptography and their practical application
-                    in software.
-                </p>
+                <p>{t('RSA.t002')}</p>
 
-                <p>
-                    The project combines arbitrary-precision
-                    arithmetic, cryptographic key generation,
-                    standardized key serialization and
-                    cross-platform software development.
-                </p>
+                <p>{t('RSA.t003')}</p>
 
             </section>
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    02 / Mathematical Foundations
-                </span>
+                <span className="dm-section-label">{t('RSA.t004')}</span>
 
-                <h2>The Mathematics Behind RSA.</h2>
+                <h2>{t('RSA.t005')}</h2>
 
-                <p>
-                    RSA relies on number theory and modular
-                    arithmetic to establish a mathematical
-                    relationship between public and private keys.
-                </p>
+                <p>{t('RSA.t006')}</p>
 
                 <div className="rsa-equations">
 
                     <div className="rsa-equation">
-                        <span>01 / MODULUS</span>
+                        <span>{t('RSA.t007')}</span>
                         <h3>n = p × q</h3>
-                        <p>Product of two large prime numbers.</p>
+                        <p>{t('RSA.t009')}</p>
                     </div>
 
                     <div className="rsa-equation">
-                        <span>02 / EULER'S TOTIENT</span>
+                        <span>{t('RSA.t010')}</span>
                         <h3>φ(n) = (p − 1)(q − 1)</h3>
-                        <p>Totient of the RSA modulus.</p>
+                        <p>{t('RSA.t012')}</p>
                     </div>
 
                     <div className="rsa-equation">
-                        <span>03 / PUBLIC EXPONENT</span>
+                        <span>{t('RSA.t013')}</span>
                         <h3>gcd(e, φ(n)) = 1</h3>
-                        <p>
-                            Public exponent coprime with
-                            the totient.
-                        </p>
+                        <p>{t('RSA.t015')}</p>
                     </div>
 
                     <div className="rsa-equation">
-                        <span>04 / PRIVATE EXPONENT</span>
+                        <span>{t('RSA.t016')}</span>
                         <h3>d ≡ e⁻¹ mod φ(n)</h3>
-                        <p>
-                            Modular multiplicative inverse
-                            of the public exponent.
-                        </p>
+                        <p>{t('RSA.t018')}</p>
                     </div>
 
                 </div>
@@ -83,66 +61,40 @@ function RSA() {
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    03 / Technical Implementation
-                </span>
+                <span className="dm-section-label">{t('RSA.t019')}</span>
 
-                <h2>Engineering the Key Generator.</h2>
+                <h2>{t('RSA.t020')}</h2>
 
                 <div className="dm-feature-grid">
 
                     <div className="dm-feature">
-                        <h4>Arbitrary-Precision Arithmetic</h4>
-                        <p>
-                            GMP and MPIR libraries for performing
-                            mathematical operations on integers
-                            exceeding native C data type limits.
-                        </p>
+                        <h4>{t('RSA.t021')}</h4>
+                        <p>{t('RSA.t022')}</p>
                     </div>
 
                     <div className="dm-feature">
-                        <h4>RSA Key Generation</h4>
-                        <p>
-                            Configurable key sizes and computation
-                            of the mathematical parameters
-                            required for RSA public and private keys.
-                        </p>
+                        <h4>{t('RSA.t023')}</h4>
+                        <p>{t('RSA.t024')}</p>
                     </div>
 
                     <div className="dm-feature">
-                        <h4>Chinese Remainder Theorem</h4>
-                        <p>
-                            Computation of CRT parameters to
-                            support optimized RSA private-key
-                            operations.
-                        </p>
+                        <h4>{t('RSA.t025')}</h4>
+                        <p>{t('RSA.t026')}</p>
                     </div>
 
                     <div className="dm-feature">
-                        <h4>Key Serialization</h4>
-                        <p>
-                            Export of generated RSA key pairs
-                            using PKCS#1 PEM formatting and
-                            OpenSSL library integration.
-                        </p>
+                        <h4>{t('RSA.t027')}</h4>
+                        <p>{t('RSA.t028')}</p>
                     </div>
 
                     <div className="dm-feature">
-                        <h4>Private Key Protection</h4>
-                        <p>
-                            Exploration of passphrase-protected
-                            private key export using AES-256-CBC
-                            encryption through OpenSSL.
-                        </p>
+                        <h4>{t('RSA.t029')}</h4>
+                        <p>{t('RSA.t030')}</p>
                     </div>
 
                     <div className="dm-feature">
-                        <h4>Cross-Platform Build Automation</h4>
-                        <p>
-                            GNU Make build configurations for
-                            Linux and Windows, with external
-                            library and dependency management.
-                        </p>
+                        <h4>{t('RSA.t031')}</h4>
+                        <p>{t('RSA.t032')}</p>
                     </div>
 
                 </div>
@@ -151,17 +103,15 @@ function RSA() {
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    04 / Application Demonstration
-                </span>
+                <span className="dm-section-label">{t('RSA.t033')}</span>
 
-                <h2>Generating an RSA Key Pair.</h2>
+                <h2>{t('RSA.t034')}</h2>
 
                 <div className="rsa-terminal">
 
                     <div className="rsa-terminal-header">
                         <span className="rsa-terminal-dot" />
-                        <span>RSA Key Generator — Terminal</span>
+                        <span>{t('RSA.t035')}</span>
                     </div>
 
                     <pre>
@@ -185,18 +135,15 @@ function RSA() {
                 <div className="rsa-output-grid">
 
                     <div className="rsa-output">
-                        <span>PUBLIC KEY</span>
+                        <span>{t('RSA.t036')}</span>
                         <h3>public.pem</h3>
-                        <p>PKCS#1 PEM-encoded RSA public key.</p>
+                        <p>{t('RSA.t038')}</p>
                     </div>
 
                     <div className="rsa-output">
-                        <span>PRIVATE KEY</span>
+                        <span>{t('RSA.t039')}</span>
                         <h3>private.pem</h3>
-                        <p>
-                            PEM-encoded RSA private key with
-                            passphrase-based encryption.
-                        </p>
+                        <p>{t('RSA.t041')}</p>
                     </div>
 
                 </div>
@@ -205,49 +152,29 @@ function RSA() {
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    05 / Security Considerations
-                </span>
+                <span className="dm-section-label">{t('RSA.t042')}</span>
 
-                <h2>Implementation as a Learning Exercise.</h2>
+                <h2>{t('RSA.t043')}</h2>
 
-                <p>
-                    This project was developed to understand
-                    cryptographic algorithms at the implementation
-                    level, rather than to replace established
-                    cryptographic libraries.
-                </p>
+                <p>{t('RSA.t044')}</p>
 
-                <p>
-                    Future improvements include stronger
-                    passphrase handling, removal of obsolete
-                    key-size options, comprehensive testing
-                    and independent security review.
-                </p>
+                <p>{t('RSA.t045')}</p>
 
-                <div className="rsa-disclaimer">
-                    This is an educational implementation and
-                    should not be used in production environments
-                    or to generate keys for sensitive applications.
-                </div>
+                <div className="rsa-disclaimer">{t('RSA.t046')}</div>
 
             </section>
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    06 / Source Code
-                </span>
+                <span className="dm-section-label">{t('RSA.t047')}</span>
 
-                <h2>Explore the Implementation.</h2>
+                <h2>{t('RSA.t048')}</h2>
 
                 <div className="dm-repository">
 
-                    <span className="dm-repository-status">
-                        ● PUBLIC REPOSITORY
-                    </span>
+                    <span className="dm-repository-status">{t('RSA.t049')}</span>
 
-                    <h3>RSA Key Generator</h3>
+                    <h3>{t('RSA.t050')}</h3>
 
                     <p>
                         C · GMP · MPIR · OpenSSL · GNU Make
@@ -258,9 +185,7 @@ function RSA() {
                         href="https://github.com/sidhantsharma24/RSA"
                         target="_blank"
                         rel="noopener noreferrer"
-                    >
-                        View Source Code on GitHub ↗
-                    </a>
+                    >{t('RSA.t052')}</a>
 
                 </div>
 

@@ -1,0 +1,84 @@
+{
+    "featured": {
+        "label": "02 / Projets",
+        "title": "Projets en vedette",
+        "viewAll": "Voir tous les projets",
+        "explore": "Découvrir le projet",
+        "previous": "Projet précédent",
+        "next": "Projet suivant"
+    },
+    "catalogue": {
+        "eyebrow": "PORTFOLIO",
+        "title": "Projets",
+        "description": "Une collection de projets pratiques portant sur la cybersécurité, les infrastructures TI d'entreprise, la programmation système et la cryptographie."
+    },
+    "detail": {
+        "notFound": "Projet introuvable.",
+        "back": "Retour aux projets",
+        "allProjects": "Tous les projets",
+        "type": "Type de projet",
+        "status": "Statut",
+        "year": "Année",
+        "technologies": "Technologies",
+        "cover": "Image de couverture du projet {{title}}"
+    },
+    "items": {
+        "dunder-mifflin": {
+            "title": "Dunder Mifflin",
+            "headline": "À quoi ressemblerait le service informatique de Dunder Mifflin?",
+            "description": "Conception et déploiement d'une infrastructure TI d'entreprise simulée à partir de zéro.",
+            "category": "Infrastructure TI d'entreprise"
+        },
+        "malware-analysis": {
+            "title": "Analyse de logiciels malveillants",
+            "headline": "Comprendre le fonctionnement interne des logiciels malveillants.",
+            "description": "Étude du comportement des logiciels malveillants par l'analyse statique et dynamique.",
+            "category": "Rétro-ingénierie"
+        },
+        "des-security": {
+            "title": "Évaluation de la sécurité du DES",
+            "headline": "Réexaminer la sécurité du Data Encryption Standard.",
+            "description": "Une étude universitaire des propriétés de sécurité et des limites du DES.",
+            "category": "Cryptographie et recherche en sécurité"
+        },
+        "rsa-key-generator": {
+            "title": "Générateur de clés RSA",
+            "headline": "Implémenter RSA à partir de zéro en C.",
+            "description": "Une implémentation à visée pédagogique de la génération de clés RSA utilisant l'arithmétique en précision arbitraire.",
+            "category": "Cryptographie appliquée"
+        },
+        "pmanage": {
+            "title": "Pmanage",
+            "headline": "Développer un gestionnaire de mots de passe à partir de zéro en C.",
+            "description": "Un utilitaire de gestion des identifiants développé en C, intégrant la gestion dynamique de la mémoire, des structures de données personnalisées, la sérialisation binaire et la programmation défensive.",
+            "category": "Programmation système"
+        },
+        "iot-firmware": {
+            "title": "Analyse de sécurité des micrologiciels IoT",
+            "headline": "Étudier les faiblesses de sécurité des systèmes embarqués.",
+            "description": "Une évaluation collaborative de la sécurité du micrologiciel d'un routeur TP-Link à l'aide de techniques d'analyse automatisées et manuelles.",
+            "category": "Sécurité des systèmes embarqués"
+        }
+    },
+    "statuses": {
+        "Ongoing": "En cours",
+        "Completed": "Terminé",
+        "In Development": "En développement"
+    },
+    "types": {
+        "Independent Project": "Projet personnel",
+        "Academic Project": "Projet universitaire",
+        "Academic Group Project": "Projet universitaire en équipe"
+    },
+    "technologyNames": {
+        "Reverse Engineering": "Rétro-ingénierie",
+        "Static Analysis": "Analyse statique",
+        "Dynamic Analysis": "Analyse dynamique",
+        "Cryptography": "Cryptographie",
+        "Security Research": "Recherche en sécurité",
+        "Memory Management": "Gestion de la mémoire",
+        "Binary Serialization": "Sérialisation binaire",
+        "File I/O": "Entrées-sorties de fichiers",
+        "Firmware Analysis": "Analyse de micrologiciels"
+    }
+}

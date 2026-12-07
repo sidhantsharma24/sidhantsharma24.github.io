@@ -1,8 +1,10 @@
 import { useState, useEffect } from 'react'
 import './BackToTop.css'
+import { useTranslation } from 'react-i18next'
 
 function BackToTop() {
 
+    const { t } = useTranslation()
     const [visible, setVisible] = useState(false)
 
     useEffect(() => {
@@ -39,8 +41,8 @@ function BackToTop() {
             type="button"
             className={`back-to-top ${visible ? 'visible' : ''}`}
             onClick={scrollToTop}
-            aria-label="Back to top"
-            title="Back to top"
+            aria-label={t('footer.backToTop')}
+            title={t('footer.backToTop')}
             tabIndex={visible ? 0 : -1}
             aria-hidden={!visible}
         >

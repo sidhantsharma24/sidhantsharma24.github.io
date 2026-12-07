@@ -1,5 +1,6 @@
 import { useParams, Link } from 'react-router-dom'
-import projects from '../data/projects.js'
+import useProjects from '../hooks/useProjects.js'
+import { useTranslation } from 'react-i18next'
 import DunderMifflin from './projects/DunderMifflin.jsx'
 import MalwareAnalysis from './projects/MalwareAnalysis.jsx'
 import DESSecurity from './projects/DESSecurity.jsx'
@@ -10,6 +11,9 @@ import RSA from './projects/RSA.jsx'
 import './ProjectDetail.css'
 
 function ProjectDetail() {
+
+    const { t } = useTranslation('projects')
+    const projects = useProjects()
 
     const { projectId } = useParams()
 

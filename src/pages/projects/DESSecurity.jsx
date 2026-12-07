@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next'
 import './DunderMifflin.css'
 import './MalwareAnalysis.css'
 import './DESSecurity.css'
@@ -8,42 +9,26 @@ import ImageLightbox from '../../components/ImageLightbox.jsx'
 import mangler from '../../assets/projects/mangler.png'
 
 function DESSecurity() {
+    const { t } = useTranslation('caseStudies')
+
     return (
         <div className="dm-content">
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    01 / Overview
-                </span>
+                <span className="dm-section-label">{t('DESSecurity.t000')}</span>
 
-                <h2>When a Cryptographic Standard Becomes Obsolete.</h2>
+                <h2>{t('DESSecurity.t001')}</h2>
 
-                <p>
-                    Conducted as part of my graduate studies in
-                    Information Systems Security at Concordia
-                    University, this research evaluates the security
-                    of the Data Encryption Standard (DES), examining
-                    its internal design, vulnerabilities and eventual
-                    obsolescence.
-                </p>
+                <p>{t('DESSecurity.t002')}</p>
 
-                <p>
-                    The objective was to investigate what the decline
-                    of DES reveals about evolving cryptographic
-                    security requirements, algorithm design and
-                    standardization.
-                </p>
+                <p>{t('DESSecurity.t003')}</p>
 
                 <div className="des-research-question">
 
-                    <span>RESEARCH QUESTION</span>
+                    <span>{t('DESSecurity.t004')}</span>
 
-                    <h3>
-                        What does the evaluation of DES reveal
-                        about evolving standards of cryptographic
-                        security?
-                    </h3>
+                    <h3>{t('DESSecurity.t005')}</h3>
 
                 </div>
 
@@ -51,40 +36,32 @@ function DESSecurity() {
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    02 / Algorithm Architecture
-                </span>
+                <span className="dm-section-label">{t('DESSecurity.t006')}</span>
 
-                <h2>Inside the Cipher.</h2>
+                <h2>{t('DESSecurity.t007')}</h2>
 
-                <p>
-                    The research examines the internal architecture
-                    of DES, including its Feistel structure, key
-                    schedule, substitution boxes, permutation
-                    operations and the Mangler function responsible
-                    for confusion and diffusion.
-                </p>
+                <p>{t('DESSecurity.t008')}</p>
 
                 <div className="des-stats">
 
                     <div className="des-stat">
                         <strong>56</strong>
-                        <span>Key length (bits)</span>
+                        <span>{t('DESSecurity.t010')}</span>
                     </div>
 
                     <div className="des-stat">
                         <strong>64</strong>
-                        <span>Block size (bits)</span>
+                        <span>{t('DESSecurity.t012')}</span>
                     </div>
 
                     <div className="des-stat">
                         <strong>16</strong>
-                        <span>Feistel rounds</span>
+                        <span>{t('DESSecurity.t014')}</span>
                     </div>
 
                     <div className="des-stat">
                         <strong>48</strong>
-                        <span>Round key (bits)</span>
+                        <span>{t('DESSecurity.t016')}</span>
                     </div>
 
                 </div>
@@ -93,8 +70,8 @@ function DESSecurity() {
 
                     <ImageLightbox
                         src={mangler}
-                        alt="Internal architecture of the DES Mangler function"
-                        caption="DES Mangler function — Original illustration created for the research report."
+                        alt={t('DESSecurity.a00')}
+                        caption={t('DESSecurity.a01')}
                     />
 
                 </div>
@@ -103,58 +80,32 @@ function DESSecurity() {
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    03 / Security Evaluation
-                </span>
+                <span className="dm-section-label">{t('DESSecurity.t017')}</span>
 
-                <h2>Evaluating the Attack Surface.</h2>
+                <h2>{t('DESSecurity.t018')}</h2>
 
-                <p>
-                    The evaluation combines established security
-                    engineering methodologies with a review of
-                    historical cryptanalytic research and known
-                    implementation weaknesses.
-                </p>
+                <p>{t('DESSecurity.t019')}</p>
 
                 <div className="dm-feature-grid">
 
                     <div className="dm-feature">
-                        <h4>STRIDE Threat Modeling</h4>
-                        <p>
-                            Evaluated threats associated with DES
-                            and its integration into larger
-                            information systems using the STRIDE
-                            framework.
-                        </p>
+                        <h4>{t('DESSecurity.t020')}</h4>
+                        <p>{t('DESSecurity.t021')}</p>
                     </div>
 
                     <div className="dm-feature">
-                        <h4>Attack Tree Analysis</h4>
-                        <p>
-                            Developed a hierarchical representation
-                            of attack strategies targeting DES,
-                            including cryptanalysis, brute force,
-                            implementation attacks and weak keys.
-                        </p>
+                        <h4>{t('DESSecurity.t022')}</h4>
+                        <p>{t('DESSecurity.t023')}</p>
                     </div>
 
                     <div className="dm-feature">
-                        <h4>Cryptanalysis</h4>
-                        <p>
-                            Examined known cryptanalytic techniques
-                            and the impact of increasing computational
-                            capabilities on the security of DES.
-                        </p>
+                        <h4>{t('DESSecurity.t024')}</h4>
+                        <p>{t('DESSecurity.t025')}</p>
                     </div>
 
                     <div className="dm-feature">
-                        <h4>Implementation Weaknesses</h4>
-                        <p>
-                            Investigated risks associated with
-                            side-channel attacks, insecure modes
-                            of operation and implementation-dependent
-                            vulnerabilities.
-                        </p>
+                        <h4>{t('DESSecurity.t026')}</h4>
+                        <p>{t('DESSecurity.t027')}</p>
                     </div>
 
                 </div>
@@ -162,14 +113,14 @@ function DESSecurity() {
 
                     <ImageLightbox
                         src={desEcb}
-                        alt="Visual demonstration of information leakage in DES ECB mode"
-                        caption="Information disclosure — Structural patterns preserved under ECB encryption."
+                        alt={t('DESSecurity.a02')}
+                        caption={t('DESSecurity.a03')}
                     />
 
                     <ImageLightbox
                         src={desAttackTree}
-                        alt="Attack tree illustrating different approaches to compromising DES encryption"
-                        caption="DES attack tree — Original threat analysis developed for the research report."
+                        alt={t('DESSecurity.a04')}
+                        caption={t('DESSecurity.a05')}
                     />
 
                 </div>
@@ -177,11 +128,9 @@ function DESSecurity() {
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    04 / Research Conclusions
-                </span>
+                <span className="dm-section-label">{t('DESSecurity.t028')}</span>
 
-                <h2>Lessons for Modern Cryptography.</h2>
+                <h2>{t('DESSecurity.t029')}</h2>
 
                 <div className="dm-capabilities">
 
@@ -192,12 +141,8 @@ function DESSecurity() {
                         </span>
 
                         <div>
-                            <h3>Security Is Not Static</h3>
-                            <p>
-                                Cryptographic algorithms must be
-                                continuously reassessed as computational
-                                capabilities and attack techniques evolve.
-                            </p>
+                            <h3>{t('DESSecurity.t031')}</h3>
+                            <p>{t('DESSecurity.t032')}</p>
                         </div>
 
                     </div>
@@ -209,13 +154,8 @@ function DESSecurity() {
                         </span>
 
                         <div>
-                            <h3>Cryptographic Agility</h3>
-                            <p>
-                                Information systems should support
-                                migration between cryptographic
-                                algorithms without requiring complete
-                                architectural redesign.
-                            </p>
+                            <h3>{t('DESSecurity.t034')}</h3>
+                            <p>{t('DESSecurity.t035')}</p>
                         </div>
 
                     </div>
@@ -227,13 +167,8 @@ function DESSecurity() {
                         </span>
 
                         <div>
-                            <h3>Forward-Thinking Security Design</h3>
-                            <p>
-                                Transparent standardization,
-                                community review and proactive
-                                security engineering are essential
-                                for long-term cryptographic resilience.
-                            </p>
+                            <h3>{t('DESSecurity.t037')}</h3>
+                            <p>{t('DESSecurity.t038')}</p>
                         </div>
 
                     </div>
@@ -244,44 +179,26 @@ function DESSecurity() {
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    05 / Research Report
-                </span>
+                <span className="dm-section-label">{t('DESSecurity.t039')}</span>
 
-                <h2>Explore the Full Research.</h2>
+                <h2>{t('DESSecurity.t040')}</h2>
 
-                <p>
-                    The complete report provides a detailed
-                    examination of DES, its internal architecture,
-                    threat models, cryptanalytic weaknesses and
-                    implications for modern cryptographic standards.
-                </p>
+                <p>{t('DESSecurity.t041')}</p>
 
                 <div className="dm-repository">
 
-                    <span className="dm-repository-status">
-                        ● PUBLISHED REPORT
-                    </span>
+                    <span className="dm-repository-status">{t('DESSecurity.t042')}</span>
 
-                    <h3>
-                        Security Evaluation of the Data Encryption
-                        Standard: A Legacy Cipher’s Lessons for
-                        Modern Cryptography
-                    </h3>
+                    <h3>{t('DESSecurity.t043')}</h3>
 
-                    <p>
-                        INSE 6150 — Graduate Research Project
-                        | Concordia University | 2025
-                    </p>
+                    <p>{t('DESSecurity.t044')}</p>
 
                     <a
                         className="ma-report-link"
                         href="https://github.com/sidhantsharma24/DES-security-evaluation"
                         target="_blank"
                         rel="noopener noreferrer"
-                    >
-                        View Report on GitHub ↗
-                    </a>
+                    >{t('DESSecurity.t045')}</a>
 
                 </div>
 

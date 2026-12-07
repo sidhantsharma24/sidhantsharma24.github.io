@@ -1,0 +1,217 @@
+{
+    "nav": {
+        "home": "Accueil",
+        "about": "À propos",
+        "projects": "Projets",
+        "skills": "Compétences",
+        "contact": "Contact"
+    },
+    "theme": {
+        "light": "Clair",
+        "dark": "Sombre",
+        "system": "Système",
+        "label": "Apparence du site"
+    },
+    "language": {
+        "label": "Langue du site"
+    },
+    "hero": {
+        "greeting": "Bonjour, je suis",
+        "title": "Cybersécurité et infrastructure TI",
+        "description": "Titulaire d'une maîtrise en génie (M.Eng.) en sécurité des systèmes d'information et de la certification CompTIA Security+, avec une expérience pratique en infrastructure TI d'entreprise, en administration de systèmes, en gestion des identités hybrides et en cybersécurité.",
+        "viewProjects": "Voir mes projets",
+        "contactMe": "Me contacter",
+        "location": "Basé à Montréal, Canada"
+    },
+    "about": {
+        "label": "01 / Parcours",
+        "title": "À propos de moi",
+        "paragraph1": "Passionné par la cybersécurité et les technologies de l'information, je suis basé à Montréal, au Canada, et titulaire d'une maîtrise en génie en sécurité des systèmes d'information de l'Université Concordia.",
+        "paragraph2": "Mes intérêts techniques couvrent les systèmes d'exploitation, les réseaux informatiques, les infrastructures TI d'entreprise, l'analyse de logiciels malveillants, la rétro-ingénierie et l'investigation numérique.",
+        "paragraph3": "J'aime comprendre le fonctionnement interne des technologies, de la programmation bas niveau et de la gestion de la mémoire aux systèmes de gestion des identités en entreprise et à la surveillance de la sécurité.",
+        "paragraph4": "Grâce à des projets personnels et à l'expérimentation pratique, je continue à développer mes compétences techniques en concevant, déployant, sécurisant et dépannant des environnements TI représentatifs de situations réelles.",
+        "education": "Formation",
+        "degree": "M.Eng. en sécurité des systèmes d'information",
+        "university": "Université Concordia, 2025",
+        "certification": "Certification",
+        "location": "Localisation",
+        "languages": "Langues",
+        "primaryLanguages": "Anglais et français",
+        "otherLanguages": "Hindi et pendjabi"
+    },
+    "featured": {
+        "label": "02 / Projets",
+        "title": "Projets en vedette",
+        "viewAll": "Voir tous les projets",
+        "explore": "Découvrir le projet",
+        "previous": "Projet précédent",
+        "next": "Projet suivant"
+    },
+    "catalogue": {
+        "eyebrow": "PORTFOLIO",
+        "title": "Projets",
+        "description": "Une collection de projets pratiques portant sur la cybersécurité, les infrastructures TI d'entreprise, la programmation système et la cryptographie."
+    },
+    "detail": {
+        "notFound": "Projet introuvable.",
+        "back": "Retour aux projets",
+        "allProjects": "Tous les projets",
+        "type": "Type de projet",
+        "status": "Statut",
+        "year": "Année",
+        "technologies": "Technologies",
+        "cover": "Image de couverture du projet {{title}}"
+    },
+    "items": {
+        "dunder-mifflin": {
+            "title": "Dunder Mifflin",
+            "headline": "À quoi ressemblerait le service informatique de Dunder Mifflin?",
+            "description": "Conception et déploiement d'une infrastructure TI d'entreprise simulée à partir de zéro.",
+            "category": "Infrastructure TI d'entreprise"
+        },
+        "malware-analysis": {
+            "title": "Analyse de logiciels malveillants",
+            "headline": "Comprendre le fonctionnement interne des logiciels malveillants.",
+            "description": "Étude du comportement des logiciels malveillants par l'analyse statique et dynamique.",
+            "category": "Rétro-ingénierie"
+        },
+        "des-security": {
+            "title": "Évaluation de la sécurité du DES",
+            "headline": "Réexaminer la sécurité du Data Encryption Standard.",
+            "description": "Une étude universitaire des propriétés de sécurité et des limites du DES.",
+            "category": "Cryptographie et recherche en sécurité"
+        },
+        "rsa-key-generator": {
+            "title": "Générateur de clés RSA",
+            "headline": "Implémenter RSA à partir de zéro en C.",
+            "description": "Une implémentation à visée pédagogique de la génération de clés RSA utilisant l'arithmétique en précision arbitraire.",
+            "category": "Cryptographie appliquée"
+        },
+        "pmanage": {
+            "title": "Pmanage",
+            "headline": "Développer un gestionnaire de mots de passe à partir de zéro en C.",
+            "description": "Un utilitaire de gestion des identifiants développé en C, intégrant la gestion dynamique de la mémoire, des structures de données personnalisées, la sérialisation binaire et la programmation défensive.",
+            "category": "Programmation système"
+        },
+        "iot-firmware": {
+            "title": "Analyse de sécurité des micrologiciels IoT",
+            "headline": "Étudier les faiblesses de sécurité des systèmes embarqués.",
+            "description": "Une évaluation collaborative de la sécurité du micrologiciel d'un routeur TP-Link à l'aide de techniques d'analyse automatisées et manuelles.",
+            "category": "Sécurité des systèmes embarqués"
+        }
+    },
+    "statuses": {
+        "Ongoing": "En cours",
+        "Completed": "Terminé",
+        "In Development": "En développement"
+    },
+    "types": {
+        "Independent Project": "Projet personnel",
+        "Academic Project": "Projet universitaire",
+        "Academic Group Project": "Projet universitaire en équipe"
+    },
+    "technologyNames": {
+        "Reverse Engineering": "Rétro-ingénierie",
+        "Static Analysis": "Analyse statique",
+        "Dynamic Analysis": "Analyse dynamique",
+        "Cryptography": "Cryptographie",
+        "Security Research": "Recherche en sécurité",
+        "Memory Management": "Gestion de la mémoire",
+        "Binary Serialization": "Sérialisation binaire",
+        "File I/O": "Entrées-sorties de fichiers",
+        "Firmware Analysis": "Analyse de micrologiciels"
+    },
+    "credentials": {
+        "label": "03 / Qualifications",
+        "title": "Formation et certifications",
+        "education": "Formation",
+        "certifications": "Certifications",
+        "issued": "Délivrée en",
+        "verify": "Vérifier la certification",
+        "logo": "Logo de {{institution}}",
+        "badge": "Badge de certification {{name}}",
+        "educationItems": {
+            "concordia": {
+                "institution": "Université Concordia",
+                "degree": "Maîtrise en génie (M.Eng.)",
+                "field": "Sécurité des systèmes d'information",
+                "location": "Montréal, Canada"
+            },
+            "chitkara": {
+                "institution": "Université Chitkara",
+                "degree": "Baccalauréat en génie",
+                "field": "Informatique et génie informatique",
+                "location": "Inde"
+            }
+        },
+        "certificationItems": {
+            "security-plus": {
+                "issued": "mai 2026"
+            }
+        },
+        "issuedDate": "Délivrée en {{date}}"
+    },
+    "contact": {
+        "label": "04 / Contact",
+        "title": "Entrons en contact",
+        "paragraph1": "Je suis ouvert aux opportunités professionnelles en cybersécurité, en infrastructure TI et en administration de systèmes.",
+        "paragraph2": "Que vous souhaitiez discuter d'une opportunité professionnelle ou d'un projet technique, n'hésitez pas à me contacter.",
+        "email": "M'écrire"
+    },
+    "footer": {
+        "backToTop": "Retour en haut",
+        "description": "Conçu et développé à partir de zéro avec React."
+    },
+    "skills": {
+        "title": "Compétences",
+        "description": "Compétences techniques développées grâce à la recherche universitaire, à des projets pratiques et à l'expérimentation personnelle.",
+        "items": {
+            "cybersecurity": {
+                "title": "Cybersécurité et opérations de sécurité",
+                "description": "Surveillance de la sécurité, détection des menaces et investigation des incidents."
+            },
+            "enterprise-it": {
+                "title": "TI d'entreprise et gestion des identités",
+                "description": "Gestion des identités en entreprise, administration des terminaux et infrastructures TI."
+            },
+            "operating-systems": {
+                "title": "Systèmes d'exploitation",
+                "description": "Administration, configuration et dépannage des systèmes dans les environnements Windows et Linux."
+            },
+            "networking": {
+                "title": "Réseaux et infrastructures",
+                "description": "Configuration et segmentation des réseaux, ainsi qu'administration des services réseau d'entreprise."
+            },
+            "programming": {
+                "title": "Programmation et scripts",
+                "description": "Programmation système, création de scripts, développement logiciel et automatisation."
+            },
+            "reverse-engineering": {
+                "title": "Rétro-ingénierie et analyse de logiciels malveillants",
+                "description": "Analyse de fichiers exécutables, du comportement des logiciels malveillants et des micrologiciels de systèmes embarqués."
+            },
+            "cryptography": {
+                "title": "Cryptographie",
+                "description": "Analyse des algorithmes cryptographiques, fondements mathématiques et implémentation logicielle."
+            },
+            "virtualization": {
+                "title": "Virtualisation et infonuagique",
+                "description": "Déploiement et administration d'infrastructures virtualisées et d'environnements infonuagiques."
+            }
+        },
+        "technologyNames": {
+            "Windows Event Logs": "Journaux d'événements Windows",
+            "Incident Response": "Réponse aux incidents",
+            "Vulnerability Assessment": "Évaluation des vulnérabilités",
+            "Group Policy": "Stratégies de groupe",
+            "NTFS Permissions": "Autorisations NTFS",
+            "Linux File Permissions": "Permissions de fichiers Linux",
+            "Routing": "Routage",
+            "Static Analysis": "Analyse statique",
+            "Dynamic Analysis": "Analyse dynamique",
+            "x86 Assembly": "Assembleur x86",
+            "Hash Functions": "Fonctions de hachage",
+            "Digital Signatures": "Signatures numériques"
+        }
+    }
+}

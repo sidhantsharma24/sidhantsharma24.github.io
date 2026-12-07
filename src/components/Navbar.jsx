@@ -1,8 +1,14 @@
 import { Link, NavLink } from 'react-router-dom'
+import { useTranslation } from 'react-i18next'
+
 import './Navbar.css'
 import ThemeSelector from './ThemeSelector'
+import LanguageSelector from './LanguageSelector'
 
 function Navbar() {
+
+    const { t } = useTranslation()
+
     return (
         <header className="navbar">
             <nav className="nav-container">
@@ -13,27 +19,41 @@ function Navbar() {
 
                 <ul className="nav-links">
                     <li>
-                        <NavLink to="/" end>Home</NavLink>
+                        <NavLink to="/" end>
+                            {t('nav.home')}
+                        </NavLink>
                     </li>
 
                     <li>
-                        <Link to="/#about">About</Link>
+                        <Link to="/#about">
+                            {t('nav.about')}
+                        </Link>
                     </li>
 
                     <li>
-                        <NavLink to="/projects">Projects</NavLink>
+                        <NavLink to="/projects">
+                            {t('nav.projects')}
+                        </NavLink>
                     </li>
 
                     <li>
-                        <NavLink to="/skills">Skills</NavLink>
+                        <NavLink to="/skills">
+                            {t('nav.skills')}
+                        </NavLink>
                     </li>
 
                     <li>
-                        <Link to="/#contact">Contact</Link>
+                        <Link to="/#contact">
+                            {t('nav.contact')}
+                        </Link>
                     </li>
 
                     <li>
                         <ThemeSelector />
+                    </li>
+
+                    <li>
+                        <LanguageSelector />
                     </li>
                 </ul>
 

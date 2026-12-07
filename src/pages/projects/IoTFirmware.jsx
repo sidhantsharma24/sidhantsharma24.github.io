@@ -1,62 +1,49 @@
+import { useTranslation } from 'react-i18next'
 import './DunderMifflin.css'
 import './IoTFirmware.css'
 import './MalwareAnalysis.css'
 
 function IoTFirmware() {
+    const { t } = useTranslation('caseStudies')
+
     return (
         <div className="dm-content">
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    01 / Overview
-                </span>
+                <span className="dm-section-label">{t('IoTFirmware.t000')}</span>
 
-                <h2>Security Beneath the Firmware.</h2>
+                <h2>{t('IoTFirmware.t001')}</h2>
 
-                <p>
-                    Conducted as part of the Internet of Things
-                    Security course at Concordia University, this
-                    collaborative academic project investigates
-                    binary code analysis and vulnerability
-                    identification in embedded IoT devices.
-                </p>
+                <p>{t('IoTFirmware.t002')}</p>
 
-                <p>
-                    The project combines a literature survey of
-                    firmware security analysis techniques with a
-                    practical security assessment of TP-Link router
-                    firmware using automated analysis and reverse
-                    engineering tools.
-                </p>
+                <p>{t('IoTFirmware.t003')}</p>
 
                 <div className="iot-target">
 
-                    <span className="iot-target-label">
-                        ANALYSIS TARGET
-                    </span>
+                    <span className="iot-target-label">{t('IoTFirmware.t004')}</span>
 
                     <h3>TP-Link TL-WR1042ND v1</h3>
 
                     <div className="iot-target-details">
 
                         <div>
-                            <span>Device type</span>
-                            <strong>Wireless Router</strong>
+                            <span>{t('IoTFirmware.t006')}</span>
+                            <strong>{t('IoTFirmware.t007')}</strong>
                         </div>
 
                         <div>
-                            <span>Firmware version</span>
+                            <span>{t('IoTFirmware.t008')}</span>
                             <strong>130923</strong>
                         </div>
 
                         <div>
-                            <span>Analysis environment</span>
+                            <span>{t('IoTFirmware.t010')}</span>
                             <strong>Linux</strong>
                         </div>
 
                         <div>
-                            <span>Primary analysis tool</span>
+                            <span>{t('IoTFirmware.t012')}</span>
                             <strong>EMBA</strong>
                         </div>
 
@@ -68,52 +55,30 @@ function IoTFirmware() {
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    02 / Analysis Methodology
-                </span>
+                <span className="dm-section-label">{t('IoTFirmware.t014')}</span>
 
-                <h2>From Firmware to Findings.</h2>
+                <h2>{t('IoTFirmware.t015')}</h2>
 
                 <div className="dm-feature-grid">
 
                     <div className="dm-feature">
-                        <h4>Firmware Extraction</h4>
-                        <p>
-                            Acquisition and extraction of the
-                            firmware image to examine embedded
-                            filesystems, executables and
-                            configuration files.
-                        </p>
+                        <h4>{t('IoTFirmware.t016')}</h4>
+                        <p>{t('IoTFirmware.t017')}</p>
                     </div>
 
                     <div className="dm-feature">
-                        <h4>Automated Security Assessment</h4>
-                        <p>
-                            Utilization of EMBA to identify
-                            potentially insecure configurations,
-                            weak credentials, vulnerable
-                            components and unsafe code patterns.
-                        </p>
+                        <h4>{t('IoTFirmware.t018')}</h4>
+                        <p>{t('IoTFirmware.t019')}</p>
                     </div>
 
                     <div className="dm-feature">
-                        <h4>Binary Reverse Engineering</h4>
-                        <p>
-                            Examination of extracted executables
-                            using Ghidra to investigate assembly
-                            code and potentially unsafe function
-                            references.
-                        </p>
+                        <h4>{t('IoTFirmware.t020')}</h4>
+                        <p>{t('IoTFirmware.t021')}</p>
                     </div>
 
                     <div className="dm-feature">
-                        <h4>Vulnerability Intelligence</h4>
-                        <p>
-                            Team-developed Python automation
-                            for enriching vulnerability findings
-                            with CVE information and associated
-                            remediation references.
-                        </p>
+                        <h4>{t('IoTFirmware.t022')}</h4>
+                        <p>{t('IoTFirmware.t023')}</p>
                     </div>
 
                 </div>
@@ -122,27 +87,25 @@ function IoTFirmware() {
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    03 / Research Findings
-                </span>
+                <span className="dm-section-label">{t('IoTFirmware.t024')}</span>
 
-                <h2>Identifying Embedded Security Risks.</h2>
+                <h2>{t('IoTFirmware.t025')}</h2>
 
                 <div className="iot-stats">
 
                     <div className="iot-stat">
                         <strong>53</strong>
-                        <span>Shell script findings</span>
+                        <span>{t('IoTFirmware.t027')}</span>
                     </div>
 
                     <div className="iot-stat">
                         <strong>15</strong>
-                        <span>Shell scripts flagged</span>
+                        <span>{t('IoTFirmware.t029')}</span>
                     </div>
 
                     <div className="iot-stat">
                         <strong>4</strong>
-                        <span>File permission findings</span>
+                        <span>{t('IoTFirmware.t031')}</span>
                     </div>
 
                 </div>
@@ -156,13 +119,8 @@ function IoTFirmware() {
                         </span>
 
                         <div>
-                            <h3>Insecure Script Patterns</h3>
-                            <p>
-                                Automated analysis identified
-                                potentially insecure coding
-                                practices across embedded
-                                shell scripts.
-                            </p>
+                            <h3>{t('IoTFirmware.t033')}</h3>
+                            <p>{t('IoTFirmware.t034')}</p>
                         </div>
 
                     </div>
@@ -174,13 +132,8 @@ function IoTFirmware() {
                         </span>
 
                         <div>
-                            <h3>Weak Credential Security</h3>
-                            <p>
-                                The team demonstrated the
-                                recovery of a weak password
-                                using John the Ripper during
-                                the firmware assessment.
-                            </p>
+                            <h3>{t('IoTFirmware.t036')}</h3>
+                            <p>{t('IoTFirmware.t037')}</p>
                         </div>
 
                     </div>
@@ -192,62 +145,34 @@ function IoTFirmware() {
                         </span>
 
                         <div>
-                            <h3>Potentially Unsafe Functions</h3>
-                            <p>
-                                Binary inspection identified
-                                references to potentially unsafe
-                                functions requiring further
-                                investigation.
-                            </p>
+                            <h3>{t('IoTFirmware.t039')}</h3>
+                            <p>{t('IoTFirmware.t040')}</p>
                         </div>
 
                     </div>
 
                 </div>
 
-                <p className="iot-findings-note">
-                    Automated findings represent potential
-                    security weaknesses and do not necessarily
-                    establish independently verified,
-                    exploitable vulnerabilities.
-                </p>
+                <p className="iot-findings-note">{t('IoTFirmware.t041')}</p>
 
             </section>
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    04 / Individual Contributions
-                </span>
+                <span className="dm-section-label">{t('IoTFirmware.t042')}</span>
 
-                <h2>My Role in the Project.</h2>
+                <h2>{t('IoTFirmware.t043')}</h2>
 
                 <div className="iot-contributions">
 
                     <ul>
-                        <li>
-                            Researched and proposed EMBA as
-                            the primary firmware security
-                            analysis framework.
-                        </li>
+                        <li>{t('IoTFirmware.t044')}</li>
 
-                        <li>
-                            Acquired the target firmware and
-                            performed automated security
-                            assessments in a Linux environment.
-                        </li>
+                        <li>{t('IoTFirmware.t045')}</li>
 
-                        <li>
-                            Examined extracted firmware
-                            components and generated
-                            analysis reports.
-                        </li>
+                        <li>{t('IoTFirmware.t046')}</li>
 
-                        <li>
-                            Investigated potentially unsafe
-                            binary functions using Ghidra
-                            and assembly-level inspection.
-                        </li>
+                        <li>{t('IoTFirmware.t047')}</li>
                     </ul>
 
                 </div>
@@ -256,43 +181,26 @@ function IoTFirmware() {
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    05 / Project Documentation
-                </span>
+                <span className="dm-section-label">{t('IoTFirmware.t048')}</span>
 
-                <h2>Explore the Research.</h2>
+                <h2>{t('IoTFirmware.t049')}</h2>
 
-                <p>
-                    The original academic presentation documents
-                    the literature survey, firmware analysis
-                    methodology, security findings and binary
-                    reverse engineering process undertaken
-                    during this collaborative project.
-                </p>
+                <p>{t('IoTFirmware.t050')}</p>
 
                 <div className="dm-repository">
 
-                    <span className="dm-repository-status">
-                        ● PUBLISHED PRESENTATION
-                    </span>
+                    <span className="dm-repository-status">{t('IoTFirmware.t051')}</span>
 
-                    <h3>
-                        Binary Code Analysis for IoT Devices
-                    </h3>
+                    <h3>{t('IoTFirmware.t052')}</h3>
 
-                    <p>
-                        INSE 6540 — Internet of Things Security
-                        | Concordia University | August 2024
-                    </p>
+                    <p>{t('IoTFirmware.t053')}</p>
 
                     <a
                         className="ma-report-link"
                         href="https://github.com/sidhantsharma24/Binary-Analysis-for-IoT-devices"
                         target="_blank"
                         rel="noopener noreferrer"
-                    >
-                        View Presentation on GitHub ↗
-                    </a>
+                    >{t('IoTFirmware.t054')}</a>
 
                 </div>
 

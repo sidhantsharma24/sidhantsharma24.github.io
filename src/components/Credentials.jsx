@@ -1,7 +1,12 @@
-import { education, certifications } from '../data/credentials.js'
+import useCredentials from '../hooks/useCredentials.js'
 import './Credentials.css'
+import { useTranslation } from 'react-i18next'
 
 function Credentials() {
+
+    const { t } = useTranslation()
+
+    const { education, certifications } = useCredentials()
     return (
         <section id="credentials" className="credentials">
 
@@ -9,10 +14,10 @@ function Credentials() {
 
                 <div className="section-heading">
                     <span className="section-label">
-                        03 / Credentials
+                        {t('credentials.label')}
                     </span>
 
-                    <h2>Education & Certifications</h2>
+                    <h2>{t('credentials.title')}</h2>
                 </div>
 
                 <div className="credentials-grid">
@@ -22,7 +27,7 @@ function Credentials() {
                     <div className="education-column">
 
                         <h3 className="credentials-subheading">
-                            Education
+                            {t('credentials.education')}
                         </h3>
 
                         <div className="education-timeline">
@@ -43,7 +48,9 @@ function Credentials() {
                                         <img
                                             className="university-logo"
                                             src={item.logo}
-                                            alt={`${item.institution} logo`}
+                                            alt={t('credentials.logo', {
+                                                institution: item.institution
+                                            })}
                                         />
                                     )}
 
@@ -73,7 +80,7 @@ function Credentials() {
                     <div className="certifications-column">
 
                         <h3 className="credentials-subheading">
-                            Certifications
+                            {t('credentials.certifications')}
                         </h3>
 
                         <div className="certifications-list">
@@ -88,7 +95,9 @@ function Credentials() {
                                         <img
                                             className="certification-badge"
                                             src={certification.badge}
-                                            alt={`${certification.name} badge`}
+                                            alt={t('credentials.badge', {
+                                                name: certification.name
+                                            })}
                                         />
                                     )}
 
@@ -103,7 +112,9 @@ function Credentials() {
                                     </p>
 
                                     <p className="certification-date">
-                                        Issued: {certification.issued}
+                                        {t('credentials.issuedDate', {
+                                            date: certification.issued
+                                        })}
                                     </p>
 
                                     {certification.credentialUrl && (
@@ -113,7 +124,7 @@ function Credentials() {
                                             target="_blank"
                                             rel="noopener noreferrer"
                                         >
-                                            Verify Credential ↗
+                                            {t('credentials.verify')} ↗
                                         </a>
                                     )}
 

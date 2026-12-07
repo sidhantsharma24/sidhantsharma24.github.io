@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next'
 import './DunderMifflin.css'
 import networkArchitecture from '../../assets/projects/dm-arch.png'
 import emailArchitecture from '../../assets/projects/email-arch.png'
@@ -10,119 +11,69 @@ import ImageLightbox from '../../components/ImageLightbox.jsx'
 import michaelLogin from '../../assets/projects/michael-login.webm'
 
 function DunderMifflin() {
+    const { t } = useTranslation('caseStudies')
+
     return (
         <div className="dm-content">
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    01 / Overview
-                </span>
+                <span className="dm-section-label">{t('DunderMifflin.t000')}</span>
 
-                <h2>From Fiction to Infrastructure.</h2>
+                <h2>{t('DunderMifflin.t001')}</h2>
 
-                <p>
-                    Inspired by the fictional paper company from
-                    The Office, Dunder Mifflin is an ongoing
-                    independent project focused on designing,
-                    deploying and administering a simulated
-                    enterprise IT environment from scratch.
-                </p>
+                <p>{t('DunderMifflin.t002')}</p>
 
-                <p>
-                    The project brings together enterprise
-                    networking, Windows and Linux administration,
-                    identity and access management, corporate
-                    email services, security monitoring and
-                    detection engineering within a virtualized
-                    environment.
-                </p>
+                <p>{t('DunderMifflin.t003')}</p>
 
-                <p>
-                    Originally designed as an on-premises
-                    infrastructure, the environment has since
-                    evolved into a hybrid identity architecture
-                    through the integration of Active Directory
-                    Domain Services with Microsoft Entra ID.
-                </p>
+                <p>{t('DunderMifflin.t004')}</p>
 
             </section>
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    02 / Infrastructure & Networking
-                </span>
+                <span className="dm-section-label">{t('DunderMifflin.t005')}</span>
 
-                <h2>Building the Enterprise Environment.</h2>
+                <h2>{t('DunderMifflin.t006')}</h2>
 
-                <p>
-                    The infrastructure is hosted on a Lenovo ThinkPad
-                    running Ubuntu, using QEMU/KVM and libvirt to
-                    provision and manage Windows and Linux virtual
-                    machines.
-                </p>
+                <p>{t('DunderMifflin.t007')}</p>
 
-                <p>
-                    A dedicated pfSense firewall separates the corporate
-                    network from the upstream network, providing routing,
-                    network address translation, DHCP services and
-                    centralized network access control.
-                </p>
+                <p>{t('DunderMifflin.t008')}</p>
 
                 <figure className="dm-figure">
 
                     <img
                         src={networkArchitecture}
-                        alt="Dunder Mifflin enterprise network topology"
+                        alt={t('DunderMifflin.a00')}
                         loading="lazy"
                     />
 
-                    <figcaption>
-                        Original on-premises network architecture
-                        of the Dunder Mifflin enterprise environment.
-                    </figcaption>
+                    <figcaption>{t('DunderMifflin.t009')}</figcaption>
 
                 </figure>
 
-                <h3>Infrastructure Design</h3>
+                <h3>{t('DunderMifflin.t010')}</h3>
 
                 <div className="dm-feature-grid">
 
                     <div className="dm-feature">
-                        <h4>Virtualization</h4>
-                        <p>
-                            QEMU/KVM, libvirt and virt-manager for
-                            virtual machine provisioning, resource
-                            allocation and network configuration.
-                        </p>
+                        <h4>{t('DunderMifflin.t011')}</h4>
+                        <p>{t('DunderMifflin.t012')}</p>
                     </div>
 
                     <div className="dm-feature">
-                        <h4>Networking</h4>
-                        <p>
-                            A dedicated corporate subnet with pfSense
-                            providing routing, NAT, DHCP and firewall
-                            services.
-                        </p>
+                        <h4>{t('DunderMifflin.t013')}</h4>
+                        <p>{t('DunderMifflin.t014')}</p>
                     </div>
 
                     <div className="dm-feature">
-                        <h4>Enterprise Servers</h4>
-                        <p>
-                            Dedicated Windows and Linux servers for
-                            directory services, corporate email,
-                            security monitoring and identity synchronization.
-                        </p>
+                        <h4>{t('DunderMifflin.t015')}</h4>
+                        <p>{t('DunderMifflin.t016')}</p>
                     </div>
 
                     <div className="dm-feature">
-                        <h4>Employee Workstations</h4>
-                        <p>
-                            Domain-joined Windows endpoints representing
-                            employee workstations, centrally administered
-                            through Active Directory and Group Policy.
-                        </p>
+                        <h4>{t('DunderMifflin.t017')}</h4>
+                        <p>{t('DunderMifflin.t018')}</p>
                     </div>
 
                 </div>
@@ -131,29 +82,16 @@ function DunderMifflin() {
 
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    03 / Enterprise Identity & Administration
-                </span>
+                <span className="dm-section-label">{t('DunderMifflin.t019')}</span>
 
-                <h2>Managing a Corporate Directory.</h2>
+                <h2>{t('DunderMifflin.t020')}</h2>
 
-                <p>
-                    Windows Server 2025 serves as the foundation of
-                    the corporate identity infrastructure through
-                    Active Directory Domain Services (AD DS), providing
-                    centralized authentication, authorization and
-                    administration of domain resources.
-                </p>
+                <p>{t('DunderMifflin.t021')}</p>
 
-                <p>
-                    The directory reflects the organizational structure
-                    of Dunder Mifflin's Scranton branch, with employee
-                    accounts, departmental organizational units,
-                    security groups, workstations and servers.
-                </p>
+                <p>{t('DunderMifflin.t022')}</p>
 
                 <div className="dm-domain-banner">
-                    <span>ACTIVE DIRECTORY DOMAIN</span>
+                    <span>{t('DunderMifflin.t023')}</span>
                     <code>ad.dundermifflin.test</code>
                 </div>
 
@@ -163,14 +101,8 @@ function DunderMifflin() {
                         <span className="dm-capability-number">01</span>
 
                         <div>
-                            <h3>Identity & Access Management</h3>
-                            <p>
-                                Administration of employee identities,
-                                departmental organizational units,
-                                security groups and service accounts,
-                                with group-based access to corporate
-                                resources.
-                            </p>
+                            <h3>{t('DunderMifflin.t026')}</h3>
+                            <p>{t('DunderMifflin.t027')}</p>
                         </div>
                     </div>
 
@@ -178,13 +110,8 @@ function DunderMifflin() {
                         <span className="dm-capability-number">02</span>
 
                         <div>
-                            <h3>Group Policy Management</h3>
-                            <p>
-                                Centralized workstation configuration,
-                                software deployment, trusted certificate
-                                distribution and corporate desktop
-                                customization through Group Policy Objects.
-                            </p>
+                            <h3>{t('DunderMifflin.t029')}</h3>
+                            <p>{t('DunderMifflin.t030')}</p>
                         </div>
                     </div>
 
@@ -192,13 +119,8 @@ function DunderMifflin() {
                         <span className="dm-capability-number">03</span>
 
                         <div>
-                            <h3>Corporate Resource Management</h3>
-                            <p>
-                                Configuration of SMB file shares,
-                                departmental access permissions and
-                                internal DNS services to support
-                                enterprise operations.
-                            </p>
+                            <h3>{t('DunderMifflin.t032')}</h3>
+                            <p>{t('DunderMifflin.t033')}</p>
                         </div>
                     </div>
 
@@ -206,13 +128,8 @@ function DunderMifflin() {
                         <span className="dm-capability-number">04</span>
 
                         <div>
-                            <h3>Endpoint Administration</h3>
-                            <p>
-                                Domain integration of Windows 11
-                                workstations and centralized deployment
-                                of security monitoring tools, including
-                                Sysmon and Wazuh agents.
-                            </p>
+                            <h3>{t('DunderMifflin.t035')}</h3>
+                            <p>{t('DunderMifflin.t036')}</p>
                         </div>
                     </div>
 
@@ -221,29 +138,16 @@ function DunderMifflin() {
             </section>
             <section className="dm-section">
 
-                <span className="dm-section-label">
-                    04 / Corporate Email Infrastructure
-                </span>
+                <span className="dm-section-label">{t('DunderMifflin.t037')}</span>
 
-                <h2>Connecting the Scranton Branch.</h2>
+                <h2>{t('DunderMifflin.t038')}</h2>
 
-                <p>
-                    A dedicated Ubuntu Server hosts the internal
-                    corporate email infrastructure using Postfix
-                    and Dovecot, integrated with Active Directory
-                    through LDAP.
-                </p>
+                <p>{t('DunderMifflin.t039')}</p>
 
-                <p>
-                    Employees authenticate using their existing
-                    directory credentials, eliminating the need
-                    to maintain separate email user accounts.
-                    Email communication is secured through TLS
-                    and an internal certificate authority.
-                </p>
+                <p>{t('DunderMifflin.t040')}</p>
 
                 <div className="dm-domain-banner">
-                    <span>CORPORATE EMAIL DOMAIN</span>
+                    <span>{t('DunderMifflin.t041')}</span>
                     <code>@dundermifflin.test</code>
                 </div>
 
@@ -251,83 +155,49 @@ function DunderMifflin() {
 
                     <img
                         src={emailArchitecture}
-                        alt="Postfix and Dovecot email architecture integrated with Active Directory"
+                        alt={t('DunderMifflin.a01')}
                         loading="lazy"
                     />
 
-                    <figcaption>
-                        Corporate email architecture integrating
-                        Postfix, Dovecot and Active Directory.
-                    </figcaption>
+                    <figcaption>{t('DunderMifflin.t043')}</figcaption>
 
                 </figure>
 
-                <h3>Core Email Services</h3>
+                <h3>{t('DunderMifflin.t044')}</h3>
 
                 <div className="dm-feature-grid">
 
                     <div className="dm-feature">
                         <h4>Postfix</h4>
-                        <p>
-                            SMTP submission, LDAP-based recipient
-                            lookups, message routing and distribution
-                            list expansion.
-                        </p>
+                        <p>{t('DunderMifflin.t046')}</p>
                     </div>
 
                     <div className="dm-feature">
                         <h4>Dovecot</h4>
-                        <p>
-                            LDAP authentication, IMAP access,
-                            LMTP delivery and virtual mailbox
-                            management.
-                        </p>
+                        <p>{t('DunderMifflin.t048')}</p>
                     </div>
 
                     <div className="dm-feature">
-                        <h4>Secure Communication</h4>
-                        <p>
-                            TLS-encrypted email communication
-                            and centralized distribution of
-                            internal CA certificates through
-                            Group Policy.
-                        </p>
+                        <h4>{t('DunderMifflin.t049')}</h4>
+                        <p>{t('DunderMifflin.t050')}</p>
                     </div>
 
                     <div className="dm-feature">
                         <h4>Mozilla Thunderbird</h4>
-                        <p>
-                            Corporate email client providing
-                            employees with access to their
-                            individual mailboxes using their
-                            domain credentials.
-                        </p>
+                        <p>{t('DunderMifflin.t052')}</p>
                     </div>
 
                 </div>
 
                 <div className="dm-scenario">
 
-                    <span className="dm-scenario-label">
-                        FUNCTIONAL DEMONSTRATION / 01
-                    </span>
+                    <span className="dm-scenario-label">{t('DunderMifflin.t053')}</span>
 
-                    <h3>What happens in Jamaica...</h3>
+                    <h3>{t('DunderMifflin.t054')}</h3>
 
-                    <p>
-                        Inspired by an episode of The Office,
-                        Michael Scott sends a vacation photograph
-                        to the packaging department's distribution
-                        address.
-                    </p>
+                    <p>{t('DunderMifflin.t055')}</p>
 
-                    <p>
-                        Postfix expands the distribution address
-                        into individual employee recipients,
-                        delivering the message to their respective
-                        virtual mailboxes while preserving the
-                        original recipient header.
-                    </p>
+                    <p>{t('DunderMifflin.t056')}</p>
 
                     <div className="dm-mail-flow">
 
@@ -351,23 +221,19 @@ function DunderMifflin() {
 
                         <ImageLightbox
                             src={scottInbox}
-                            alt="Michael Scott's Thunderbird email interface"
-                            caption="Michael Scott — Sender"
+                            alt={t('DunderMifflin.a02')}
+                            caption={t('DunderMifflin.a03')}
                         />
 
                         <ImageLightbox
                             src={darrylInbox}
-                            alt="Darryl Philbin receiving the distribution email"
-                            caption="Darryl Philbin — Recipient"
+                            alt={t('DunderMifflin.a04')}
+                            caption={t('DunderMifflin.a05')}
                         />
 
                     </div>
 
-                    <p className="dm-caption">
-                        End-to-end validation of SMTP submission,
-                        distribution list expansion, virtual mailbox
-                        delivery and IMAP retrieval.
-                    </p>
+                    <p className="dm-caption">{t('DunderMifflin.t064')}</p>
 
                 </div>
 
@@ -375,133 +241,88 @@ function DunderMifflin() {
 
             <section className="dm-section">
 
-    <span className="dm-section-label">
-        05 / Security Monitoring & Detection Engineering
-    </span>
+    <span className="dm-section-label">{t('DunderMifflin.t065')}</span>
 
-    <h2>Building Security Visibility.</h2>
+    <h2>{t('DunderMifflin.t066')}</h2>
 
-    <p>
-        A centralized security monitoring infrastructure
-        was implemented using Wazuh and Microsoft Sysmon
-        to collect, analyze and correlate security events
-        across the corporate environment.
-    </p>
+    <p>{t('DunderMifflin.t067')}</p>
 
-    <p>
-        Windows workstations, the domain controller
-        and the Linux mail server were enrolled into
-        the monitoring infrastructure, providing
-        visibility across multiple operating systems
-        and enterprise services.
-    </p>
+    <p>{t('DunderMifflin.t068')}</p>
     <figure className="dm-figure">
 
         <img
             src={securityArchitecture}
-            alt="Centralized security monitoring architecture using Wazuh and Sysmon"
+            alt={t('DunderMifflin.a06')}
             loading="lazy"
         />
 
-        <figcaption>
-            Centralized security monitoring and
-            endpoint telemetry architecture.
-        </figcaption>
+        <figcaption>{t('DunderMifflin.t069')}</figcaption>
 
     </figure>
     <div className="dm-feature-grid">
 
         <div className="dm-feature">
-            <h4>Centralized SIEM</h4>
-            <p>
-                Wazuh all-in-one deployment on a
-                dedicated Ubuntu Server for centralized
-                log collection, analysis and alerting.
-            </p>
+            <h4>{t('DunderMifflin.t070')}</h4>
+            <p>{t('DunderMifflin.t071')}</p>
         </div>
 
         <div className="dm-feature">
-            <h4>Endpoint Telemetry</h4>
-            <p>
-                Microsoft Sysmon for enhanced Windows
-                process creation and system activity
-                monitoring.
-            </p>
+            <h4>{t('DunderMifflin.t072')}</h4>
+            <p>{t('DunderMifflin.t073')}</p>
         </div>
 
         <div className="dm-feature">
-            <h4>Automated Deployment</h4>
-            <p>
-                Centralized deployment of endpoint
-                monitoring agents and Sysmon through
-                Active Directory Group Policy.
-            </p>
+            <h4>{t('DunderMifflin.t074')}</h4>
+            <p>{t('DunderMifflin.t075')}</p>
         </div>
 
         <div className="dm-feature">
-            <h4>Detection Engineering</h4>
-            <p>
-                Custom Wazuh XML rules for identifying
-                and correlating potentially suspicious
-                endpoint activity.
-            </p>
+            <h4>{t('DunderMifflin.t076')}</h4>
+            <p>{t('DunderMifflin.t077')}</p>
         </div>
 
     </div>
 
     <div className="dm-scenario">
 
-        <span className="dm-scenario-label">
-            FUNCTIONAL DEMONSTRATION / 02
-        </span>
+        <span className="dm-scenario-label">{t('DunderMifflin.t078')}</span>
 
-        <h3>Detecting Endpoint Reconnaissance.</h3>
+        <h3>{t('DunderMifflin.t079')}</h3>
 
-        <p>
-            A controlled reconnaissance scenario was
-            conducted on a domain-joined Windows
-            workstation to validate the detection
-            capabilities of the monitoring infrastructure.
-        </p>
+        <p>{t('DunderMifflin.t080')}</p>
 
-        <p>
-            Custom Wazuh rules identify the execution
-            of common system discovery utilities and
-            correlate repeated activity originating
-            from the same parent process within a
-            defined time window.
-        </p>
+        <p>{t('DunderMifflin.t081')}</p>
 
         <div className="dm-detection-flow">
 
             <div className="dm-detection-stage">
-                <span>01 / ACTIVITY</span>
-                <h4>Endpoint Discovery</h4>
-                <p>Windows discovery utilities</p>
+                <span>{t('DunderMifflin.t082')}</span>
+                <h4>{t('DunderMifflin.t083')}</h4>
+                <p>{t('DunderMifflin.t084')}</p>
             </div>
 
             <span className="dm-flow-arrow">↓</span>
 
             <div className="dm-detection-stage">
-                <span>02 / TELEMETRY</span>
+                <span>{t('DunderMifflin.t086')}</span>
                 <h4>Microsoft Sysmon</h4>
-                <p>Event ID 1 — Process Creation</p>
+                <p>{t('DunderMifflin.t088')}</p>
             </div>
 
             <span className="dm-flow-arrow">↓</span>
 
             <div className="dm-detection-stage">
-                <span>03 / DETECTION</span>
-                <h4>Wazuh Rule 100100</h4>
-                <p>Individual discovery activity</p>
+                <span>{t('DunderMifflin.t090')}</span>
+                <h4>{t('DunderMifflin.t091')}</h4>
+                <p>{t('DunderMifflin.t092')}</p>
             </div>
 
             <span className="dm-flow-arrow">↓</span>
 
             <div className="dm-detection-stage dm-detection-alert">
-                <span>04 / CORRELATION</span>
-                <h4>Wazuh Rule 100101</h4>
-                <p>Rapid endpoint reconnaissance detected</p>
+                <span>{t('DunderMifflin.t094')}</span>
+                <h4>{t('DunderMifflin.t095')}</h4>
+                <p>{t('DunderMifflin.t096')}</p>
             </div>
 
         </div>
@@ -510,17 +331,17 @@ function DunderMifflin() {
 
             <div>
                 <strong>4</strong>
-                <span>Correlation frequency</span>
+                <span>{t('DunderMifflin.t098')}</span>
             </div>
 
             <div>
                 <strong>60s</strong>
-                <span>Correlation window</span>
+                <span>{t('DunderMifflin.t100')}</span>
             </div>
 
             <div>
                 <strong>8</strong>
-                <span>Correlated alert level</span>
+                <span>{t('DunderMifflin.t102')}</span>
             </div>
 
         </div>
@@ -529,18 +350,13 @@ function DunderMifflin() {
 
             <img
                 src={reconnaissanceDetection}
-                alt="Wazuh dashboard displaying a correlated endpoint reconnaissance alert"
+                alt={t('DunderMifflin.a07')}
                 loading="lazy"
             />
 
         </figure>
 
-        <p className="dm-caption">
-            Successful generation of a correlated
-            reconnaissance alert on DM-DESK01 using
-            Sysmon process creation telemetry and
-            custom Wazuh detection rules.
-        </p>
+        <p className="dm-caption">{t('DunderMifflin.t103')}</p>
 
     </div>
 
@@ -548,98 +364,64 @@ function DunderMifflin() {
 
         <section className="dm-section">
 
-    <span className="dm-section-label">
-        06 / Microsoft Entra & Hybrid Identity
-    </span>
+    <span className="dm-section-label">{t('DunderMifflin.t104')}</span>
 
-    <h2>Bridging On-Premises and Cloud Identity.</h2>
+    <h2>{t('DunderMifflin.t105')}</h2>
 
-    <p>
-        To extend the existing on-premises identity
-        infrastructure, Microsoft Entra ID was integrated
-        with Active Directory Domain Services through
-        Microsoft Entra Connect Sync.
-    </p>
+    <p>{t('DunderMifflin.t106')}</p>
 
-    <p>
-        A dedicated Windows Server 2025 instance,
-        DM-SYNC01, was deployed to synchronize selected
-        employee identities and directory attributes
-        with the cloud-based identity platform.
-    </p>
+    <p>{t('DunderMifflin.t107')}</p>
 
-    <p>
-        This integration allows synchronized employees
-        to authenticate to Microsoft cloud services
-        using their corporate identities while retaining
-        on-premises Active Directory as the source
-        of authority for synchronized identity attributes.
-    </p>
+    <p>{t('DunderMifflin.t108')}</p>
 
     <ImageLightbox
         src={hybridArchitecture}
-        alt="Hybrid identity architecture integrating Active Directory with Microsoft Entra ID through Entra Connect Sync"
-        caption="Hybrid identity architecture connecting on-premises Active Directory with Microsoft Entra ID."
+        alt={t('DunderMifflin.a08')}
+        caption={t('DunderMifflin.a09')}
     />
 
-    <h3>Hybrid Identity Implementation</h3>
+    <h3>{t('DunderMifflin.t109')}</h3>
 
     <div className="dm-feature-grid">
 
         <div className="dm-feature">
             <h4>Microsoft Entra ID</h4>
-            <p>
-                Configuration and administration of a
-                dedicated cloud identity tenant representing
-                the Dunder Mifflin organization.
-            </p>
+            <p>{t('DunderMifflin.t111')}</p>
         </div>
 
         <div className="dm-feature">
-            <h4>Directory Synchronization</h4>
-            <p>
-                Deployment of Microsoft Entra Connect
-                Sync on a dedicated domain-joined
-                Windows Server.
-            </p>
+            <h4>{t('DunderMifflin.t112')}</h4>
+            <p>{t('DunderMifflin.t113')}</p>
         </div>
 
         <div className="dm-feature">
-            <h4>Scoped Synchronization</h4>
-            <p>
-                Controlled synchronization of selected
-                employee identities through a dedicated
-                pilot security group.
-            </p>
+            <h4>{t('DunderMifflin.t114')}</h4>
+            <p>{t('DunderMifflin.t115')}</p>
         </div>
 
         <div className="dm-feature">
-            <h4>Cloud Authentication & MFA</h4>
-            <p>
-                Validation of cloud authentication using
-                synchronized employee accounts and
-                enrollment in Microsoft Authenticator.
-            </p>
+            <h4>{t('DunderMifflin.t116')}</h4>
+            <p>{t('DunderMifflin.t117')}</p>
         </div>
 
     </div>
 
-    <h3>Identity Namespace</h3>
+    <h3>{t('DunderMifflin.t118')}</h3>
 
     <div className="dm-identity-grid">
 
         <div className="dm-identity-item">
-            <span>ON-PREMISES DIRECTORY</span>
+            <span>{t('DunderMifflin.t119')}</span>
             <code>ad.dundermifflin.test</code>
         </div>
 
         <div className="dm-identity-item">
-            <span>MICROSOFT ENTRA TENANT</span>
+            <span>{t('DunderMifflin.t121')}</span>
             <code>dundermifflin2.onmicrosoft.com</code>
         </div>
 
         <div className="dm-identity-item">
-            <span>CORPORATE EMAIL DOMAIN</span>
+            <span>{t('DunderMifflin.t123')}</span>
             <code>dundermifflin.test</code>
         </div>
 
@@ -647,24 +429,13 @@ function DunderMifflin() {
 
     <div className="dm-scenario">
 
-        <span className="dm-scenario-label">
-            FUNCTIONAL DEMONSTRATION / 03
-        </span>
+        <span className="dm-scenario-label">{t('DunderMifflin.t125')}</span>
 
-        <h3>From Scranton to the Cloud.</h3>
+        <h3>{t('DunderMifflin.t126')}</h3>
 
-        <p>
-            Synchronized employee accounts were used
-            to authenticate to Microsoft cloud services,
-            validating the hybrid identity integration.
-        </p>
+        <p>{t('DunderMifflin.t127')}</p>
 
-        <p>
-            Employee display names, job titles and
-            organizational attributes configured in
-            Active Directory are reflected in their
-            corresponding cloud identities.
-        </p>
+        <p>{t('DunderMifflin.t128')}</p>
 
         <figure className="dm-figure">
 
@@ -676,24 +447,13 @@ function DunderMifflin() {
                 <source
                     src={michaelLogin}
                     type="video/webm"
-                />
+                />{t('DunderMifflin.t129')}</video>
 
-                Your browser does not support video playback.
-
-            </video>
-
-            <figcaption>
-                Michael Scott authenticating to Microsoft
-                cloud services using his synchronized
-                corporate identity.
-            </figcaption>
+            <figcaption>{t('DunderMifflin.t130')}</figcaption>
 
         </figure>
 
-        <p className="dm-caption">
-            Demonstration of successful cloud authentication
-            using synchronized on-premises employee identities.
-        </p>
+        <p className="dm-caption">{t('DunderMifflin.t131')}</p>
 
     </div>
 
@@ -701,35 +461,21 @@ function DunderMifflin() {
 
 <section className="dm-section dm-documentation">
 
-    <span className="dm-section-label">
-        08 / Project Documentation
-    </span>
+    <span className="dm-section-label">{t('DunderMifflin.t132')}</span>
 
-    <h2>Explore the Implementation.</h2>
+    <h2>{t('DunderMifflin.t133')}</h2>
 
-    <p>
-        Detailed architecture diagrams, configuration
-        examples, deployment procedures, detection rules
-        and technical documentation will be maintained
-        in a dedicated GitHub repository.
-    </p>
+    <p>{t('DunderMifflin.t134')}</p>
 
     <div className="dm-repository">
 
-        <span className="dm-repository-status">
-            ● DOCUMENTATION IN PROGRESS
-        </span>
+        <span className="dm-repository-status">{t('DunderMifflin.t135')}</span>
 
         <h3>dunder-mifflin-enterprise-lab</h3>
 
-        <p>
-            Enterprise infrastructure, system administration,
-            security monitoring and hybrid identity.
-        </p>
+        <p>{t('DunderMifflin.t137')}</p>
 
-        <span className="dm-repository-pending">
-            GitHub repository — coming soon
-        </span>
+        <span className="dm-repository-pending">{t('DunderMifflin.t138')}</span>
 
     </div>
 

@@ -1,0 +1,140 @@
+{
+    "nav": {
+        "home": "Home",
+        "about": "About",
+        "projects": "Projects",
+        "skills": "Skills",
+        "contact": "Contact"
+    },
+    "theme": {
+        "light": "Light",
+        "dark": "Dark",
+        "system": "System",
+        "label": "Website appearance"
+    },
+    "language": {
+        "label": "Website language"
+    },
+    "hero": {
+        "greeting": "Hello, I'm",
+        "title": "Cybersecurity & IT Infrastructure",
+        "description": "M.Eng. in Information Systems Security and CompTIA Security+ certified, with hands-on experience in enterprise IT infrastructure, system administration, hybrid identity management and cybersecurity.",
+        "viewProjects": "View Projects",
+        "contactMe": "Contact Me",
+        "location": "Based in Montréal, Canada"
+    },
+    "about": {
+        "label": "01 / Background",
+        "title": "About Me",
+        "paragraph1": "I'm a cybersecurity and IT enthusiast based in Montréal, Canada, with a Master's degree in Information Systems Security from Concordia University.",
+        "paragraph2": "My technical interests span operating systems, computer networks, enterprise infrastructure, malware analysis, reverse engineering and digital forensics.",
+        "paragraph3": "I enjoy understanding how technology works beneath the surface, from low-level programming and memory management to enterprise identity systems and security monitoring.",
+        "paragraph4": "Through independent projects and hands-on experimentation, I continue to develop my technical skills by designing, deploying, securing and troubleshooting real-world IT environments.",
+        "education": "Education",
+        "degree": "M.Eng. Information Systems Security",
+        "university": "Concordia University, 2025",
+        "certification": "Certification",
+        "location": "Location",
+        "languages": "Languages",
+        "primaryLanguages": "English & French",
+        "otherLanguages": "Hindi & Punjabi"
+    },
+    "featured": {
+        "label": "02 / Projects",
+        "title": "Featured Projects",
+        "viewAll": "View All Projects",
+        "explore": "Explore Project",
+        "previous": "Previous project",
+        "next": "Next project"
+    },
+    "catalogue": {
+        "eyebrow": "PORTFOLIO",
+        "title": "Projects",
+        "description": "A collection of hands-on projects exploring cybersecurity, enterprise infrastructure, systems programming and cryptography."
+    },
+    "detail": {
+        "notFound": "Project not found.",
+        "back": "Back to Projects",
+        "allProjects": "All Projects",
+        "type": "Project Type",
+        "status": "Status",
+        "year": "Year",
+        "technologies": "Technologies",
+        "cover": "{{title}} cover"
+    },
+    "items": {
+        "dunder-mifflin": {
+            "title": "Dunder Mifflin",
+            "headline": "What would Dunder Mifflin's IT department look like?",
+            "description": "Building a simulated enterprise infrastructure from scratch.",
+            "category": "Enterprise IT Infrastructure"
+        },
+        "malware-analysis": {
+            "title": "Malware Analysis",
+            "headline": "Understanding malicious software beneath the surface.",
+            "description": "Exploring malware behavior through static and dynamic analysis.",
+            "category": "Reverse Engineering"
+        },
+        "des-security": {
+            "title": "DES Security Evaluation",
+            "headline": "Revisiting the security of the Data Encryption Standard.",
+            "description": "An academic investigation into the security properties and limitations of DES.",
+            "category": "Cryptography & Security Research"
+        },
+        "rsa-key-generator": {
+            "title": "RSA Key Generator",
+            "headline": "Implementing RSA from scratch in C.",
+            "description": "An educational implementation of RSA key generation using arbitrary-precision arithmetic.",
+            "category": "Applied Cryptography"
+        },
+        "pmanage": {
+            "title": "Pmanage",
+            "headline": "Building a password manager from scratch in C.",
+            "description": "A credential management utility built from scratch in C, featuring dynamic memory management, custom data structures, binary serialization and defensive programming.",
+            "category": "Systems Programming"
+        },
+        "iot-firmware": {
+            "title": "IoT Firmware Security Analysis",
+            "headline": "Investigating security weaknesses in embedded systems.",
+            "description": "A collaborative security assessment of TP-Link router firmware using automated and manual analysis techniques.",
+            "category": "Embedded Systems Security"
+        }
+    },
+    "statuses": {
+        "Ongoing": "Ongoing",
+        "Completed": "Completed",
+        "In Development": "In Development"
+    },
+    "types": {
+        "Independent Project": "Independent Project",
+        "Academic Project": "Academic Project",
+        "Academic Group Project": "Academic Group Project"
+    },
+    "technologyNames": {},
+    "credentials": {
+        "label": "03 / Credentials",
+        "title": "Education & Certifications",
+        "education": "Education",
+        "certifications": "Certifications",
+        "issued": "Issued",
+        "verify": "Verify Credential",
+        "logo": "{{institution}} logo",
+        "badge": "{{name}} badge",
+        "issuedDate": "Issued: {{date}}"
+    },
+    "contact": {
+        "label": "04 / Contact",
+        "title": "Let's connect",
+        "paragraph1": "I'm open to opportunities in cybersecurity, IT infrastructure and systems administration.",
+        "paragraph2": "Whether you'd like to discuss a professional opportunity or a technical project, feel free to reach out.",
+        "email": "Email Me"
+    },
+    "footer": {
+        "backToTop": "Back to top",
+        "description": "Designed and built from scratch with React."
+    },
+    "skills": {
+        "title": "Skills",
+        "description": "Technical skills developed through academic research, hands-on projects and independent experimentation."
+    }
+}

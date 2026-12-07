@@ -1,8 +1,12 @@
-import projects from '../data/projects.js'
+import useProjects from '../hooks/useProjects.js'
+import { useTranslation } from 'react-i18next'
 import ProjectCard from '../components/ProjectCard.jsx'
 import './ProjectsPage.css'
 
 function ProjectsPage() {
+
+    const { t } = useTranslation('projects')
+    const projects = useProjects()
 
     return (
         <section className="projects-page">
@@ -12,17 +16,15 @@ function ProjectsPage() {
                 <div className="projects-page-header">
 
                     <span className="projects-page-eyebrow">
-                        PORTFOLIO
+                        {t('catalogue.eyebrow')}
                     </span>
 
                     <h1>
-                        Projects<span>.</span>
+                        {t('catalogue.title')}<span>.</span>
                     </h1>
 
                     <p>
-                        A collection of hands-on projects exploring
-                        cybersecurity, enterprise infrastructure,
-                        systems programming and cryptography.
+                        {t('catalogue.description')}
                     </p>
 
                 </div>
