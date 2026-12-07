@@ -1,0 +1,80 @@
+/* Responsive overrides loaded after component styles. */
+.nav-toggle { display: none; }
+
+@media (max-width: 1024px) {
+    .nav-container { padding: 10px 24px; flex-wrap: wrap; gap: 0; }
+    .nav-toggle {
+        display: inline-flex; align-items: center; justify-content: center;
+        width: 44px; height: 44px; border: 1px solid var(--border);
+        border-radius: 8px; background: transparent; color: var(--navbar-text);
+        font-size: 24px; cursor: pointer;
+    }
+    .nav-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .nav-links { display: none; flex-basis: 100%; min-width: 0; }
+    .nav-links.is-open {
+        display: grid; grid-template-columns: minmax(0, 1fr) auto;
+        gap: 0 16px; align-items: center; padding: 12px 0 8px;
+        max-height: calc(100vh - 66px); max-height: calc(100dvh - 66px);
+        overflow-y: auto;
+    }
+    .nav-links > li { grid-column: 1 / -1; min-width: 0; }
+    .nav-links a { display: flex; align-items: center; min-height: 44px; padding: 8px 4px; }
+    .nav-links a::before { display: none; }
+    .nav-links .nav-theme, .nav-links .nav-language { grid-column: auto; border-top: 1px solid var(--border); padding-top: 12px; }
+    .nav-language { justify-self: end; }
+    .theme-selector select { min-height: 44px; max-width: 100%; }
+    .language-selector button { min-width: 44px; min-height: 44px; }
+    section[id] { scroll-margin-top: 80px; }
+    .credentials-grid { gap: 32px; }
+    .certification-card, .certification-card:hover { padding: 24px; }
+    .certification-badge { position: static; width: 90px; height: 90px; margin-bottom: 16px; }
+}
+
+@media (max-width: 768px) {
+    #root > main { min-width: 0; }
+    .hero { min-height: auto; }
+    .hero-container { padding: 64px 24px; }
+    .hero-name { font-size: clamp(34px, 9vw, 48px); letter-spacing: -1.5px; }
+    .hero-description, .contact p { font-size: 16px; }
+    .hero-buttons { gap: 12px; }
+    .hero-buttons .btn { padding: 13px 18px; text-align: center; }
+    .about-grid, .credentials-grid, .skills-grid, .projects-page-grid { grid-template-columns: minmax(0, 1fr); }
+    .about-details { padding: 24px; }
+    .carousel-content { min-width: 0; padding: 24px; overflow-wrap: anywhere; }
+    .carousel-headline { font-size: clamp(25px, 6vw, 32px); }
+    .carousel-description { font-size: 16px; }
+    .carousel-tabs button { min-width: 0; overflow-wrap: anywhere; font-size: 12px; padding: 12px 3px; }
+    .carousel-slide:hover { transform: none; }
+    .project-card-content, .project-card.flagship .project-card-content { padding: 20px; min-width: 0; }
+    .project-card.flagship { grid-template-columns: minmax(0, 1fr); }
+    .project-card.flagship h2 { font-size: 26px; }
+    .project-detail-container, .skills-page-container { min-width: 0; }
+    .project-detail-header, .dm-content, .skill-card, .project-card-content, .about-details, .education-item { overflow-wrap: anywhere; }
+    .dm-content { margin-top: 40px; }
+    .dm-content img, .dm-content video { max-width: 100%; height: auto; }
+    .dm-content pre { max-width: 100%; overflow-x: auto; overflow-wrap: normal; }
+    .dm-content code { max-width: 100%; overflow-wrap: anywhere; }
+    .dm-mail-flow { padding: 16px; }
+    .dm-mail-recipients { min-width: 0; max-width: 100%; }
+    .dm-capability { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+    .lightbox-dialog { padding: 12px; }
+    .lightbox-content { max-width: 100%; max-height: 100%; overflow-y: auto; }
+    .lightbox-content img { max-height: 70vh; max-height: 70dvh; }
+    .lightbox-close { width: 44px; height: 44px; }
+    .contact-links { gap: 12px; }
+    .contact-button { padding: 14px 18px; }
+    .footer { padding-bottom: 76px; }
+    .back-to-top { width: 44px; height: 44px; right: 16px; bottom: max(16px, env(safe-area-inset-bottom)); }
+}
+
+@media (max-width: 400px) {
+    .nav-container, .hero-container, .about-container, .projects-container,
+    .credentials-container, .contact-container, .footer-container,
+    .projects-page-container, .project-detail-container { padding-left: 20px; padding-right: 20px; }
+    .hero-buttons .btn { flex: 1 1 auto; }
+    .project-detail-meta { grid-template-columns: minmax(0, 1fr); }
+    .dm-scenario, .dm-feature, .dm-repository, .iot-target, .iot-contributions,
+    .rsa-equation, .rsa-output, .pm-roadmap-item, .des-research-question { padding: 18px; }
+    .des-stats { gap: 10px; }
+    .des-stat { padding: 16px 8px; }
+}

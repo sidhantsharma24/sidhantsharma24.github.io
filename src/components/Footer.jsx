@@ -18,7 +18,7 @@ function Footer() {
 
                     <button
                         type="button"
-                        className="back-to-top"
+                        className="footer-back-to-top"
                         onClick={() => window.scrollTo({
                             top: 0,
                             behavior: 'smooth'

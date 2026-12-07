@@ -140,7 +140,7 @@
     transition: color 0.2s ease;
 }
 
-carousel-tabs button.active,
+.carousel-tabs button.active,
 .carousel-tabs button:hover {
     color: var(--text-primary);
 }

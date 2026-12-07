@@ -26,14 +26,14 @@
     text-decoration: none;
 }
 
-.back-to-top {
+.footer-back-to-top {
     font-size: 14px;
     color: var(--text-secondary);
     text-decoration: none;
     transition: color 0.2s ease;
 }
 
-.back-to-top:hover {
+.footer-back-to-top:hover {
     color: var(--accent);
 }
 
@@ -57,3 +57,5 @@
     }
 }
 
+
+.footer-back-to-top { background: transparent; border: 0; cursor: pointer; font: inherit; min-height: 44px; }
