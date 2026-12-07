@@ -1,0 +1,122 @@
+import { useState } from 'react'
+import projects from '../data/projects.js'
+import './ProjectCarousel.css'
+
+function ProjectCarousel() {
+
+    const [activeIndex, setActiveIndex] = useState(0)
+    const [isPaused, setIsPaused] = useState(false)
+    const activeProject = projects[activeIndex]
+
+    function nextSlide() {
+        setActiveIndex((previous) =>
+            (previous + 1) % projects.length
+        )
+    }
+
+    function previousSlide() {
+        setActiveIndex((previous) =>
+            (previous - 1 + projects.length) % projects.length
+        )
+    }
+
+    
+    return (
+        <div className="project-carousel" >
+            
+            <article
+                key={activeProject.id}
+                className="carousel-slide"
+                onMouseEnter={() => setIsPaused(true)} 
+                onMouseLeave={() => setIsPaused(false)}
+                style={{
+                    backgroundImage: activeProject.cover
+                        ? `url("${activeProject.cover}")`
+                        : 'none'
+                }}
+                
+            >
+                <div className="carousel-overlay">
+
+                    <div className="carousel-content">
+
+                        <span className="carousel-category">
+                            {activeProject.category} · {activeProject.year}
+                        </span>
+
+                        <h3 className="carousel-headline">
+                            {activeProject.headline}
+                        </h3>
+
+                        <p className="carousel-description">
+                            {activeProject.description}
+                        </p>
+
+                        <span className="carousel-link">
+                            Explore Project →
+                        </span>
+
+                    </div>
+
+                </div>
+            </article>
+
+            <div className="carousel-controls">
+                
+                 <button
+                    type="button"
+                    onClick={previousSlide}
+                    aria-label="Previous project"
+                 >
+                    ←
+    </button>
+
+                <span className="carousel-counter">
+                    {String(activeIndex + 1).padStart(2, '0')}
+                    {' / '}
+                    {String(projects.length).padStart(2, '0')}
+                </span>
+
+                <button
+                    type="button"
+                    onClick={nextSlide}
+                    aria-label="Next project"
+                >
+                    →
+                </button>
+
+            </div>
+
+            <div className="carousel-tabs">
+                {projects.map((project, index) => (
+                    <button
+                        type="button"
+                        key={project.id}
+                        className={index === activeIndex ? 'active' : ''}
+                        aria-pressed={index === activeIndex}
+                        onClick={() => setActiveIndex(index)}
+                    >
+                        <span className="tab-track">
+                            {index === activeIndex && (
+                                <span
+                                    className="tab-progress"
+                                    onAnimationEnd={nextSlide}
+                                    style={{
+                                        animationPlayState: isPaused
+                                            ? 'paused'
+                                            : 'running'
+                                    }}
+                                />
+                            )}
+                        </span>
+
+                        {project.title}
+                    </button>
+                ))}
+            </div>
+
+        </div>
+    )
+}
+
+export default ProjectCarousel

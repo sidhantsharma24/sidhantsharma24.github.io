@@ -1,0 +1,135 @@
+.project-card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 32px;
+
+    transition:
+        border-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.project-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-4px);
+}
+
+.project-card.featured {
+    border-left: 3px solid var(--accent);
+}
+
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.project-category {
+    font-family: monospace;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--accent);
+}
+
+.project-year {
+    font-family: monospace;
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.featured-badge {
+    align-self: flex-start;
+    padding: 6px 12px;
+
+    background-color: rgba(229, 57, 53, 0.1);
+    color: var(--accent);
+
+    border: 1px solid var(--accent);
+    border-radius: 4px;
+
+    font-family: monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.project-title {
+    font-size: 26px;
+    color: var(--text-primary);
+}
+
+.project-description {
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--text-secondary);
+}
+
+.project-technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    margin-top: auto;
+    padding-top: 12px;
+}
+
+.technology-tag {
+    padding: 6px 10px;
+
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+
+    color: var(--text-secondary);
+    font-family: monospace;
+    font-size: 12px;
+}
+
+.projects {
+    padding: 100px 0;
+    border-top: 1px solid var(--border);
+}
+
+.projects-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+.projects-intro {
+    max-width: 700px;
+    margin-bottom: 40px;
+
+    color: var(--text-secondary);
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.projects-grid .featured {
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 768px) {
+    .projects {
+        padding: 64px 0;
+    }
+
+    .projects-container {
+        padding: 0 24px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
